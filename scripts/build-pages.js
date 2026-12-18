@@ -18,7 +18,7 @@ const {
 } = require("../src/data/site-data");
 const { renderPage, escapeHtml, googleBusinessProfileIcon, googleMapsIcon, indiaMartIcon, footerUtilityLinks, googleBusinessProfileHref, googleMapsHref, indiaMartHref } = require("../src/templates/layout");
 
-const { growthDate, sourcingNote, compositionNote, richGrades, newForms } = require("../src/data/growth-pages");
+const { growthDate, sourcingNote, compositionNote, richGrades, newForms, moneyPageLeads } = require("../src/data/growth-pages");
 
 const root = path.resolve(__dirname, "..");
 const generatedAt = "2026-07-04";
@@ -1509,12 +1509,20 @@ function coreFaq(slug, h1) {
 }
 
 function addGeneratedPage({ slug, type, title, description, h1, intro, eyebrow, image, imageAlt, breadcrumbs = [], body, faq, faqIntro, canonicalSlug, canonicalUrl, robots, ...extra }) {
-  const enrichedBody = body + topMoneyHubBlock(slug) + growthHubBlock(slug);
+  const lead = moneyPageLeads[slug];
+  if (lead) {
+    faq = [...lead.faq, ...(faq || [])];
+    extra.lastmod = growthDate;
+  }
+  const leadHtml = lead
+    ? lead.sections.map((section) => proseSection(section.title, section.paragraphs, section.table ? dataTable(section.table.headers, section.table.rows) : "")).join("")
+    : "";
+  const enrichedBody = leadHtml + body + topMoneyHubBlock(slug) + growthHubBlock(slug);
   addPage({
     slug,
     type,
-    title,
-    description,
+    title: (lead && lead.title) || title,
+    description: (lead && lead.description) || description,
     canonicalSlug,
     canonicalUrl,
     robots,

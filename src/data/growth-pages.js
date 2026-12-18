@@ -282,4 +282,173 @@ const newForms = [
   }
 ];
 
-module.exports = { growthDate, sourcingNote, compositionNote, richGrades, newForms };
+// ---- Growth batch 2: lead content for the four Chennai money pages ----
+const kg = (t, density = 7.93) => (2.438 * 1.219 * t * density).toFixed(1);
+const rangeNote = "Commonly requested range. Availability for the exact grade, size and quantity is confirmed with the quotation.";
+
+const moneyPageLeads = {
+  "stainless-steel-suppliers-chennai/": {
+    sections: [
+      {
+        title: "What Bharat Metals supplies from Chennai",
+        paragraphs: [
+          "Bharat Metals is a stainless steel dealer, stockist and supplier at Majfa Towers, Mookernallamuthu Street, George Town, Chennai 600001, in business since 1986. The table below shows the stainless steel products, grades and size ranges buyers in Chennai ask for most often.",
+          rangeNote
+        ],
+        table: {
+          headers: ["Product", "Grades", "Commonly requested sizes"],
+          rows: [
+            ["Sheets", "202, 304, 304L, 316, 316L, 310S, 430", "0.3 mm to 6 mm thick; 4 x 8 ft, 1250 x 2500 mm, 5 x 10 ft"],
+            ["Plates", "304, 304L, 316, 316L, 310S", "6 mm to 50 mm thick; cut to size"],
+            ["Coils and strips", "202, 304, 316, 430", "0.3 mm to 3 mm thick; slit widths on request"],
+            ["Pipes (seamless and welded)", "304, 304L, 316, 316L, 310S, 321", "1/2 inch NB to 12 inch NB; Sch 5 to Sch 160"],
+            ["Polished and ornamental pipes", "202, 304, 316", "12.7 mm to 101.6 mm OD; round, square and rectangular"],
+            ["Round bars and rods", "202, 303, 304, 316, 410, 420, 431", "3 mm to 300 mm diameter"],
+            ["Hex, square and flat bars", "202, 304, 316, 410", "6 mm to 100 mm; flats 12 x 3 mm to 150 x 25 mm"],
+            ["Angles and channels", "202, 304, 316", "20 x 20 x 3 mm to 100 x 100 x 10 mm"],
+            ["Flanges and buttweld fittings", "304, 304L, 316, 316L", "1/2 inch to 12 inch; 150# to 600#"],
+            ["Special grades against order", "321, 904L, Duplex 2205, Super Duplex 2507, 17-4PH", "Sheets, plates, pipes and bars"]
+          ]
+        }
+      },
+      {
+        title: "How to order stainless steel from Bharat Metals in Chennai",
+        paragraphs: [
+          "Send the grade, product form, size, quantity and delivery location by call, WhatsApp or email. Bharat Metals checks stock and market availability and replies with a quotation that states make, rate basis, taxes and delivery time.",
+          "On confirmation the material is cut or packed as required and either collected from George Town or delivered within Chennai. For buyers elsewhere in Tamil Nadu and in nearby states it is booked through transport. A Material Test Certificate is supplied when it is asked for with the enquiry."
+        ]
+      }
+    ],
+    faq: [
+      { q: "Where is Bharat Metals located in Chennai?", a: "Bharat Metals is at No. 19 (10), Shop No. G1 and S10, Majfa Towers, Mookernallamuthu Street, George Town, Chennai 600001. Working hours are 10 AM to 6 PM, Monday to Saturday." },
+      { q: "Which stainless steel grades are available with Bharat Metals in Chennai?", a: "SS 202, 304, 304L, 310, 316, 316L, 410, 420 and 430 are the regular grades. SS 321, 904L, Duplex 2205, Super Duplex 2507 and 17-4PH are arranged against order." },
+      { q: "Does Bharat Metals deliver stainless steel within Chennai?", a: "Yes. Delivery can be arranged within Chennai and its industrial areas such as Ambattur, Guindy, Sriperumbudur and Oragadam, and material is booked by transport to the rest of Tamil Nadu and nearby states." },
+      { q: "Can I buy stainless steel cut to size in Chennai?", a: "Yes. Sheets, plates, pipes and bars can be cut to the required size. Mention the cut sizes and quantity in the enquiry." }
+    ]
+  },
+  "stainless-steel-sheets-chennai/": {
+    sections: [
+      {
+        title: "Stainless steel sheet sizes, thicknesses and finishes available in Chennai",
+        paragraphs: [
+          "Bharat Metals supplies stainless steel sheets from Chennai in the grades, sizes and finishes below. Sheets up to 6 mm are cold rolled; thicker material is supplied as hot rolled plate.",
+          rangeNote
+        ],
+        table: {
+          headers: ["Parameter", "Details"],
+          rows: [
+            ["Grades", "SS 202, 304, 304L, 316, 316L, 310S, 409, 430"],
+            ["Thickness", "0.3 mm to 6 mm (sheet); 6 mm and above (plate)"],
+            ["Standard sizes", "4 x 8 ft (1219 x 2438 mm), 1250 x 2500 mm, 5 x 10 ft (1524 x 3048 mm)"],
+            ["Finishes", "2B, BA, No. 4, hairline, matt, mirror (No. 8), PVC coated"],
+            ["Decorative", "Colour coated, embossed, etched, chequered and perforated sheets"],
+            ["Standard", "ASTM A240 / ASME SA240"],
+            ["Make", "Jindal make on request; other makes as available"],
+            ["Services", "Cutting to size, PVC coating, polishing"],
+            ["Documents", "Material Test Certificate on request"]
+          ]
+        }
+      },
+      {
+        title: "Weight of a stainless steel sheet",
+        paragraphs: [
+          "Sheets are sold by weight, so it helps to know the weight before asking for a rate. Weight in kg = length in metres x width in metres x thickness in mm x density. Use a density of 7.93 for SS 304 and 7.98 for SS 316.",
+          "The table gives the theoretical weight of one 4 x 8 ft (1219 x 2438 mm) SS 304 sheet. Actual weight varies slightly with mill thickness tolerance."
+        ],
+        table: {
+          headers: ["Thickness", "Weight of one 4 x 8 ft SS 304 sheet"],
+          rows: [0.5, 0.8, 1.0, 1.2, 1.5, 2.0, 3.0, 4.0, 5.0, 6.0].map((t) => [`${t.toFixed(1)} mm`, `${kg(t)} kg`])
+        }
+      }
+    ],
+    faq: [
+      { q: "What is the weight of a 4 x 8 ft SS 304 sheet?", a: `A 1 mm thick 4 x 8 ft (1219 x 2438 mm) SS 304 sheet weighs about ${kg(1)} kg. Multiply by the thickness in mm for other thicknesses, for example about ${kg(2)} kg for 2 mm.` },
+      { q: "Which stainless steel sheet sizes are available in Chennai?", a: "The standard sizes are 4 x 8 ft (1219 x 2438 mm), 1250 x 2500 mm and 5 x 10 ft (1524 x 3048 mm), in thicknesses from 0.3 mm to 6 mm. Sheets can also be cut to size." },
+      { q: "What is the difference between 2B, BA and No. 4 finish?", a: "2B is the standard smooth, dull cold-rolled mill finish. BA is bright annealed and reflective. No. 4 is a brushed satin finish with fine polishing lines, common for kitchen equipment and lifts." }
+    ]
+  },
+  "stainless-steel-pipes-chennai/": {
+    sections: [
+      {
+        title: "Stainless steel pipe sizes and schedules available in Chennai",
+        paragraphs: [
+          "Bharat Metals supplies seamless and welded stainless steel pipes from Chennai in SS 304, 304L, 316, 316L, 310S and 321 to ASTM A312, and polished ornamental pipes in SS 202, 304 and 316 to ASTM A554.",
+          "Industrial pipe is ordered by nominal bore (NB) and schedule. The table shows the outside diameter and the Sch 10S and Sch 40S wall thickness for the common sizes, as per ASME B36.19. " + rangeNote
+        ],
+        table: {
+          headers: ["Nominal bore", "Outside diameter", "Sch 10S wall", "Sch 40S wall"],
+          rows: [
+            ["1/2 inch (15 NB)", "21.3 mm", "2.11 mm", "2.77 mm"],
+            ["3/4 inch (20 NB)", "26.7 mm", "2.11 mm", "2.87 mm"],
+            ["1 inch (25 NB)", "33.4 mm", "2.77 mm", "3.38 mm"],
+            ["1 1/4 inch (32 NB)", "42.2 mm", "2.77 mm", "3.56 mm"],
+            ["1 1/2 inch (40 NB)", "48.3 mm", "2.77 mm", "3.68 mm"],
+            ["2 inch (50 NB)", "60.3 mm", "2.77 mm", "3.91 mm"],
+            ["2 1/2 inch (65 NB)", "73.0 mm", "3.05 mm", "5.16 mm"],
+            ["3 inch (80 NB)", "88.9 mm", "3.05 mm", "5.49 mm"],
+            ["4 inch (100 NB)", "114.3 mm", "3.05 mm", "6.02 mm"],
+            ["6 inch (150 NB)", "168.3 mm", "3.40 mm", "7.11 mm"],
+            ["8 inch (200 NB)", "219.1 mm", "3.76 mm", "8.18 mm"]
+          ]
+        }
+      },
+      {
+        title: "Seamless or welded: which pipe to order",
+        paragraphs: [
+          "Order seamless pipe for pressure, steam, hydraulic and critical process lines, or whenever the drawing or purchase specification says seamless. Order welded (ERW) pipe for water, air, low-pressure process lines, structural work and railings, where it does the job at a lower cost.",
+          "For railings, gates and furniture, ask for polished pipe by outside diameter and thickness with the finish you need: mirror, satin or matt."
+        ]
+      }
+    ],
+    faq: [
+      { q: "What is the outside diameter of a 1 inch NB stainless steel pipe?", a: "A 1 inch NB (25 NB) pipe has an outside diameter of 33.4 mm. The wall thickness is 2.77 mm in Sch 10S and 3.38 mm in Sch 40S." },
+      { q: "Which SS pipe sizes are available in Chennai?", a: "Industrial pipes are commonly supplied from 1/2 inch NB to 12 inch NB in Sch 5 to Sch 160, and polished pipes from 12.7 mm to 101.6 mm outside diameter. Availability for the exact size is confirmed with the quotation." },
+      { q: "Does Bharat Metals supply both seamless and welded SS pipes?", a: "Yes. Seamless and welded pipes to ASTM A312 and polished welded pipes to ASTM A554 are supplied from Chennai." }
+    ]
+  },
+  "ss-304-sheets-chennai/": {
+    title: "SS 304 Sheet Dealers in Chennai | Sizes, Weight, 2B and No. 4",
+    description: "SS 304 sheets in Chennai from Bharat Metals: 0.3 to 6 mm, 4 x 8 ft and 5 x 10 ft, 2B, BA, No. 4 and mirror finish, Jindal make on request. Weight chart and MTC.",
+    sections: [
+      {
+        title: "SS 304 sheet sizes and weight chart",
+        paragraphs: [
+          "Bharat Metals supplies SS 304 and 304L sheets from Chennai in 0.3 mm to 6 mm thickness, in 4 x 8 ft (1219 x 2438 mm), 1250 x 2500 mm and 5 x 10 ft (1524 x 3048 mm) sizes, in 2B, BA, No. 4, hairline, matt and mirror finish, with PVC coating where needed. Jindal make is supplied on request.",
+          "The table gives the theoretical weight of one 4 x 8 ft SS 304 sheet, using a density of 7.93. " + rangeNote
+        ],
+        table: {
+          headers: ["Thickness", "Weight of one 4 x 8 ft sheet", "Weight per square metre"],
+          rows: [0.5, 0.8, 1.0, 1.2, 1.5, 2.0, 3.0, 4.0, 5.0, 6.0].map((t) => [`${t.toFixed(1)} mm`, `${kg(t)} kg`, `${(t * 7.93).toFixed(2)} kg`])
+        }
+      },
+      {
+        title: "SS 304 chemical composition and mechanical properties",
+        paragraphs: ["Limits as per ASTM A240 for UNS S30400. Single values are maximums unless a range is shown. Check the Material Test Certificate supplied with the material against your purchase specification."],
+        table: {
+          headers: ["Property", "SS 304 (ASTM A240)"],
+          rows: [
+            ["Carbon (C)", "0.07 % max"],
+            ["Chromium (Cr)", "17.5 - 19.5 %"],
+            ["Nickel (Ni)", "8.0 - 10.5 %"],
+            ["Manganese (Mn)", "2.00 % max"],
+            ["Silicon (Si)", "0.75 % max"],
+            ["Phosphorus (P)", "0.045 % max"],
+            ["Sulphur (S)", "0.030 % max"],
+            ["Nitrogen (N)", "0.10 % max"],
+            ["Tensile strength", "515 MPa min"],
+            ["Yield strength (0.2% proof)", "205 MPa min"],
+            ["Elongation", "40 % min"],
+            ["Hardness", "201 HBW max (92 HRB max)"],
+            ["Equivalents", "UNS S30400, EN 1.4301, JIS SUS304"]
+          ]
+        }
+      }
+    ],
+    faq: [
+      { q: "What is the weight of a 1 mm SS 304 sheet?", a: `A 1 mm SS 304 sheet weighs 7.93 kg per square metre, so one 4 x 8 ft (1219 x 2438 mm) sheet weighs about ${kg(1)} kg.` },
+      { q: "What is the difference between SS 304 and SS 304L sheets?", a: "SS 304L has a lower carbon limit of 0.030 % against 0.07 % for SS 304. It is preferred for heavy welding because it resists corrosion beside the weld. Corrosion resistance is otherwise similar." }
+    ]
+  }
+};
+
+module.exports = { growthDate, sourcingNote, compositionNote, richGrades, newForms, moneyPageLeads };
