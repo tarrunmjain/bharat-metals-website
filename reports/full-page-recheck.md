@@ -4,8 +4,8 @@ Generated: 2026-07-03
 
 ## Inventory
 
-- Total HTML pages: 571
-- Total pages in sitemap: 571
+- Total HTML pages: 583
+- Total pages in sitemap: 583
 - Grade pages: 24
 - City pages: 126
 - Industry pages: 26
@@ -46,12 +46,12 @@ Generated: 2026-07-03
 - City pages strengthened with profile, products, grades, RFQ, nearby cities and FAQs: yes
 - Industry pages strengthened with product relevance, grades, city links, RFQ and FAQs: yes
 - Product and grade pages strengthened with forms, grade tables/links, city links, RFQ and FAQs: yes
-- Image status counts: real image 571
+- Image status counts: real image 583
 
 ## Technical Summary
 
 - Broken internal links counted in audit: 0
-- Pages in sitemap: 571
+- Pages in sitemap: 583
 - CNAME present: yes
 - .nojekyll present: yes
 - GoDaddy/DNS/domain records changed: no
