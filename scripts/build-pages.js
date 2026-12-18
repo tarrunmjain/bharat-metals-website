@@ -18,7 +18,7 @@ const {
 } = require("../src/data/site-data");
 const { renderPage, escapeHtml, googleBusinessProfileIcon, googleMapsIcon, indiaMartIcon, footerUtilityLinks, googleBusinessProfileHref, googleMapsHref, indiaMartHref } = require("../src/templates/layout");
 
-const { growthDate, sourcingNote, compositionNote, richGrades, newForms, moneyPageLeads, alloyGrades, stainlessSpecialSummaries } = require("../src/data/growth-pages");
+const { growthDate, sourcingNote, compositionNote, richGrades, newForms, moneyPageLeads, alloyGrades, stainlessSpecialSummaries, metaOverrides, homeDescription } = require("../src/data/growth-pages");
 
 const root = path.resolve(__dirname, "..");
 const generatedAt = "2026-07-04";
@@ -1521,8 +1521,9 @@ function addGeneratedPage({ slug, type, title, description, h1, intro, eyebrow, 
   addPage({
     slug,
     type,
-    title: (lead && lead.title) || title,
-    description: (lead && lead.description) || description,
+    title: (metaOverrides[slug] && metaOverrides[slug].title) || (lead && lead.title) || title,
+    description: (metaOverrides[slug] && metaOverrides[slug].description) || (lead && lead.description) || description,
+    ...(metaOverrides[slug] ? { lastmod: growthDate } : {}),
     canonicalSlug,
     canonicalUrl,
     robots,
@@ -1645,14 +1646,20 @@ const gscCtrLocationOverrides = {
 
 const gscCtrLocationNames = new Set(Object.keys(gscCtrLocationOverrides));
 
+function listWords(items) {
+  return items.length > 1 ? `${items.slice(0, -1).join(", ")} and ${items[items.length - 1]}` : items.join("");
+}
+
 function cityPageTitle(city) {
-  return gscCtrLocationOverrides[city.name]?.title || `Stainless Steel Suppliers in ${city.name} | Bharat Metals`;
+  if (gscCtrLocationOverrides[city.name]?.title) return gscCtrLocationOverrides[city.name].title;
+  const withGrades = `Stainless Steel Suppliers in ${city.name} | SS 202, 304, 316`;
+  return withGrades.length <= 62 ? withGrades : `Stainless Steel Suppliers in ${city.name} | Bharat Metals`;
 }
 
 function cityPageDescription(city) {
   return (
     gscCtrLocationOverrides[city.name]?.description ||
-    `Stainless steel suppliers for ${city.name}. Bharat Metals Chennai supports enquiries for ${city.products.slice(0, 5).join(", ")} and grades such as ${city.grades.join(", ")}.`
+    `Stainless steel ${listWords(city.products.slice(0, 4).map((item) => item.toLowerCase()))} in ${listWords(city.grades.slice(0, 3))} for ${city.name}, supplied from Chennai by Bharat Metals since 1986. Cut to size, MTC on request.`
   );
 }
 
@@ -3133,8 +3140,8 @@ function buildProductPages() {
     addGeneratedPage({
       slug: `${form.slug}/`,
       type: "product-form",
-      title: `${form.name} in Chennai | Bharat Metals`,
-      description: `${form.name} suppliers in Chennai for Tamil Nadu buyers. Share grade, ${buyerSpec(form)}, quantity and delivery location.`,
+      title: `${form.name} Suppliers in Chennai | SS 202, 304, 316`.length <= 62 ? `${form.name} Suppliers in Chennai | SS 202, 304, 316` : `${form.name} Suppliers in Chennai`,
+      description: `${form.name} in SS 202, 304, 316 and other grades from Bharat Metals, Chennai dealers since 1986. Cut to size, MTC on request, supply across Tamil Nadu.`,
       h1: `${form.name} Suppliers in Chennai`,
       eyebrow: "Stainless steel product",
       intro: productIntro(form),
@@ -3177,8 +3184,8 @@ function buildGradePages() {
     addGeneratedPage({
       slug: `${grade.slug}/`,
       type: "grade",
-      title: `${grade.name} Suppliers in Chennai | Bharat Metals`,
-      description: `${grade.name} stainless steel suppliers in Chennai for pipes, sheets, plates, rods, bars and fittings.`,
+      title: `${grade.name} Suppliers in Chennai | Sheets, Pipes, Rods, Bars`,
+      description: `${grade.name} stainless steel sheets, plates, pipes, tubes, rods, bars, flanges and fittings from Bharat Metals, Chennai dealers since 1986. Cut to size, MTC on request.`,
       h1: `${grade.name} Stainless Steel Suppliers in Chennai`,
       eyebrow: "Stainless steel grade",
       intro: gradeIntro(grade),
@@ -3882,6 +3889,15 @@ function homepageSearchSectionHtml() {
         </div>
       </section>`;
 }
+function updateHomepageDescription() {
+  const file = path.join(root, "index.html");
+  const html = fs.readFileSync(file, "utf8");
+  const next = html
+    .replace(/(<meta name="description" content=")[^"]*(")/, `$1${homeDescription}$2`)
+    .replace(/(<meta property="og:description" content=")[^"]*(")/, `$1${homeDescription}$2`);
+  if (next !== html) fs.writeFileSync(file, next);
+}
+
 function updateHomepageLinks() {
   const file = path.join(root, "index.html");
   let html = fs.readFileSync(file, "utf8");
@@ -4511,6 +4527,7 @@ function generate() {
     fs.writeFileSync(target, html);
   });
   updateHomepageLinks();
+  updateHomepageDescription();
   const markedFiles = applyBuildMarkersToFiles();
   const urls = writeSitemap(unique);
   writeLlmsTxt(unique);

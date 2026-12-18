@@ -615,4 +615,53 @@ const stainlessSpecialSummaries = {
 };
 richGrades.push(...alloyGrades);
 
-module.exports = { growthDate, sourcingNote, compositionNote, richGrades, newForms, moneyPageLeads, alloyGrades, stainlessSpecialSummaries };
+// ---- Growth batch 4: titles and descriptions for high-impression, low-click pages (GSC Sep-Dec 2026) ----
+const metaOverrides = {
+  "ss-304-equivalent-grades/": {
+    title: "SS 304 Equivalent Grades | UNS S30400, EN 1.4301, SUS304",
+    description: "SS 304 equivalent grades in one table: UNS S30400, EN 1.4301 (X5CrNi18-10), JIS SUS304 and BS 304S31. Sheets, pipes and bars supplied from Chennai by Bharat Metals."
+  },
+  "ss-316-equivalent-grades/": {
+    title: "SS 316 Equivalent Grades | UNS S31600, EN 1.4401, SUS316",
+    description: "SS 316 equivalent grades in one table: UNS S31600, EN 1.4401 (X5CrNiMo17-12-2), JIS SUS316 and BS 316S31. Sheets, pipes and bars supplied from Chennai."
+  },
+  "stainless-steel-equivalent-grades/": {
+    title: "Stainless Steel Equivalent Grades Chart | AISI, UNS, EN, JIS",
+    description: "Stainless steel equivalent grades chart for SS 202, 304, 304L, 316, 316L, 310, 410, 420 and 430 across AISI, UNS, EN and JIS. From Bharat Metals, Chennai."
+  },
+  "ss-202-vs-ss-304/": {
+    title: "SS 202 vs SS 304: Difference, Cost and Which One to Use",
+    description: "SS 304 has about 8% nickel and resists rust better. SS 202 replaces part of the nickel with manganese, costs less and suits dry indoor use. Compare before you buy."
+  },
+  "ss-304-vs-ss-316/": {
+    title: "SS 304 vs SS 316: Difference, Cost and Which One to Use",
+    description: "SS 316 adds about 2% molybdenum for coastal, chemical and chloride resistance. SS 304 is the economical all-round grade. Compare composition, uses and cost."
+  },
+  "x5crni18-10-stainless-steel-chennai/": {
+    title: "X5CrNi18-10 Equivalent: SS 304, EN 1.4301, UNS S30400",
+    description: "X5CrNi18-10 is the EN name for stainless steel 1.4301, equivalent to AISI / SS 304, UNS S30400 and JIS SUS304. Sheets, pipes and bars supplied from Chennai."
+  },
+  "en-1-4301-stainless-steel-chennai/": {
+    title: "EN 1.4301 Equivalent: AISI 304 / SS 304 Suppliers in Chennai",
+    description: "EN 1.4301 (X5CrNi18-10) is equivalent to AISI / SS 304, UNS S30400 and JIS SUS304. Sheets, plates, pipes and bars supplied from Chennai by Bharat Metals."
+  },
+  "en-1-4401-stainless-steel-chennai/": {
+    title: "EN 1.4401 Equivalent: AISI 316 / SS 316 Suppliers in Chennai",
+    description: "EN 1.4401 (X5CrNiMo17-12-2) is equivalent to AISI / SS 316, UNS S31600 and JIS SUS316. Sheets, plates, pipes and bars supplied from Chennai by Bharat Metals."
+  },
+  "en-1-4404-stainless-steel-chennai/": {
+    title: "EN 1.4404 Equivalent: AISI 316L / SS 316L Suppliers in Chennai",
+    description: "EN 1.4404 (X2CrNiMo17-12-2) is equivalent to AISI / SS 316L, UNS S31603 and JIS SUS316L. Sheets, plates, pipes and bars supplied from Chennai by Bharat Metals."
+  },
+  "stainless-steel-suppliers-maldives/": {
+    title: "Stainless Steel Export to Maldives from Chennai | Bharat Metals",
+    description: "Stainless steel export enquiries for the Maldives: SS 304 and 316 pipes, sheets, plates, fasteners and fittings from Chennai. Share size, quantity and port for a quote."
+  },
+  "stainless-steel-suppliers-colombo/": {
+    title: "Stainless Steel Export to Colombo from Chennai | Bharat Metals",
+    description: "Stainless steel export enquiries for Colombo: SS 304, 316 and 316L pipes, sheets, plates, fasteners and fittings from Chennai. Share size, quantity and port for a quote."
+  }
+};
+const homeDescription = "Stainless steel dealers in Chennai since 1986. SS 202, 304 and 316 sheets, plates, pipes, rods, bars, flanges and fittings, cut to size with MTC. Call +91 99412 33888.";
+
+module.exports = { growthDate, sourcingNote, compositionNote, richGrades, newForms, moneyPageLeads, alloyGrades, stainlessSpecialSummaries, metaOverrides, homeDescription };

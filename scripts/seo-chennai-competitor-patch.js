@@ -174,7 +174,7 @@ const skipped = [];
 patch("index.html", {
   title: "Stainless Steel Dealers in Chennai | Bharat Metals Since 1986",
   h1: "STAINLESS STEEL DEALERS & SUPPLIERS IN CHENNAI SINCE 1986",
-  description: "Bharat Metals is a Chennai stainless steel dealer, stockist, supplier and wholesaler since 1986 for SS 304/316 sheets, plates, coils, pipes, tubes, rods, bars, angles, flanges and fittings.",
+  description: "Stainless steel dealers in Chennai since 1986. SS 202, 304 and 316 sheets, plates, pipes, rods, bars, flanges and fittings, cut to size with MTC. Call +91 99412 33888.",
   keyword: "Stainless steel dealers in Chennai",
   intro: "Established in 1986, Bharat Metals is a Chennai-based stainless steel dealer, stockist, supplier and wholesaler serving fabricators, industries, traders, contractors, home users and project procurement teams. Send SS 304, SS 316 and other stainless steel requirements by product form, size, finish, quantity, make preference, certificate need and delivery location."
 }, homeSection, changed, skipped);
