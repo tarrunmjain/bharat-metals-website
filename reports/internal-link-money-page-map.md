@@ -2,22 +2,22 @@
 
 | Target page | Incoming links | Homepage linked | Footer linked | Sitemap linked |
 | --- | ---: | --- | --- | --- |
-| /stainless-steel-suppliers-chennai/ | 1383 | yes | yes | yes |
-| /ss-304-sheets-chennai/ | 690 | yes | yes | yes |
-| /ss-316-sheets-chennai/ | 680 | yes | yes | yes |
-| /stainless-steel-pipes-chennai/ | 681 | yes | yes | yes |
-| /jindal-stainless-steel-sheets-chennai/ | 680 | yes | yes | yes |
-| /jindal-ss-304-sheet-chennai/ | 679 | yes | yes | yes |
-| /jindal-ss-316-sheet-chennai/ | 679 | yes | yes | yes |
-| /jindal-stainless-steel-pipes-chennai/ | 631 | yes | yes | yes |
-| /jindal-polished-pipes-chennai/ | 575 | yes | yes | yes |
-| /ss-304-sheet-price-chennai/ | 585 | yes | yes | yes |
-| /ss-316-sheet-price-chennai/ | 574 | yes | yes | yes |
-| /polished-stainless-steel-pipes-chennai/ | 574 | yes | yes | yes |
-| /stainless-steel-suppliers-ambattur/ | 1254 | yes | yes | yes |
-| /stainless-steel-suppliers-coimbatore/ | 1199 | yes | yes | yes |
-| /stainless-steel-suppliers-sricity/ | 1179 | yes | yes | yes |
-| /stainless-steel-suppliers-tada/ | 1176 | yes | yes | yes |
+| /stainless-steel-suppliers-chennai/ | 1404 | yes | yes | yes |
+| /ss-304-sheets-chennai/ | 704 | yes | yes | yes |
+| /ss-316-sheets-chennai/ | 694 | yes | yes | yes |
+| /stainless-steel-pipes-chennai/ | 694 | yes | yes | yes |
+| /jindal-stainless-steel-sheets-chennai/ | 689 | yes | yes | yes |
+| /jindal-ss-304-sheet-chennai/ | 682 | yes | yes | yes |
+| /jindal-ss-316-sheet-chennai/ | 682 | yes | yes | yes |
+| /jindal-stainless-steel-pipes-chennai/ | 638 | yes | yes | yes |
+| /jindal-polished-pipes-chennai/ | 582 | yes | yes | yes |
+| /ss-304-sheet-price-chennai/ | 592 | yes | yes | yes |
+| /ss-316-sheet-price-chennai/ | 581 | yes | yes | yes |
+| /polished-stainless-steel-pipes-chennai/ | 583 | yes | yes | yes |
+| /stainless-steel-suppliers-ambattur/ | 1268 | yes | yes | yes |
+| /stainless-steel-suppliers-coimbatore/ | 1213 | yes | yes | yes |
+| /stainless-steel-suppliers-sricity/ | 1193 | yes | yes | yes |
+| /stainless-steel-suppliers-tada/ | 1190 | yes | yes | yes |
 
 ## Source Anchors
 

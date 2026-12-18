@@ -1,8 +1,8 @@
 # New Money Pages Created
 
 - Total pages before: 452
-- Total pages after: 564
-- New/cluster pages added in this sprint: 105
+- Total pages after: 571
+- New/cluster pages added in this sprint: 106
 
 ## By Cluster
 

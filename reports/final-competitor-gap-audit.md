@@ -21,7 +21,7 @@
 - Micro-location pages: 7
 - City/product/make money pages: 26
 - Blog posts in authority hub: 23
-- Sitemap count before/after: 452 -> 564
+- Sitemap count before/after: 452 -> 571
 
 ## Safety checks
 

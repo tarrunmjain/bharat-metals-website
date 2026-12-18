@@ -18,6 +18,8 @@ const {
 } = require("../src/data/site-data");
 const { renderPage, escapeHtml, googleBusinessProfileIcon, googleMapsIcon, indiaMartIcon, footerUtilityLinks, googleBusinessProfileHref, googleMapsHref, indiaMartHref } = require("../src/templates/layout");
 
+const { growthDate, sourcingNote, compositionNote, richGrades, newForms } = require("../src/data/growth-pages");
+
 const root = path.resolve(__dirname, "..");
 const generatedAt = "2026-07-04";
 function currentShortCommit() {
@@ -1507,7 +1509,7 @@ function coreFaq(slug, h1) {
 }
 
 function addGeneratedPage({ slug, type, title, description, h1, intro, eyebrow, image, imageAlt, breadcrumbs = [], body, faq, faqIntro, canonicalSlug, canonicalUrl, robots, ...extra }) {
-  const enrichedBody = body + topMoneyHubBlock(slug);
+  const enrichedBody = body + topMoneyHubBlock(slug) + growthHubBlock(slug);
   addPage({
     slug,
     type,
@@ -2129,7 +2131,7 @@ function buildTechnicalEquivalentPages() {
 }
 
 function buildAdditionalGradePages() {
-  additionalGradePages.forEach((page) => {
+  additionalGradePages.filter((page) => !richGradeSlugs.has(page.slug)).forEach((page) => {
     const gradeName = page.h1.replace(" Enquiry Page", "");
     addGeneratedPage({
       slug: page.slug,
@@ -2285,6 +2287,168 @@ function buildCityProductMoneyPages() {
   });
 }
 
+// ---- Growth batch 1 (December 2026): special grades and missing product forms ----
+const richGradeSlugs = new Set(richGrades.map((grade) => grade.slug));
+const growthFormLinks = newForms.map((form) => ({ name: form.name, slug: form.slug }));
+const growthGradeLinks = richGrades.map((grade) => ({ name: grade.name, slug: grade.slug }));
+const growthHubMap = {
+  "stainless-steel/": [...growthFormLinks, ...growthGradeLinks],
+  "products/": [...growthFormLinks, ...growthGradeLinks],
+  "technical-data/": growthGradeLinks,
+  "stainless-steel-equivalent-grades/": growthGradeLinks,
+  "stainless-steel-bars/": growthFormLinks.filter((link) => /hex|square-bars|bright/.test(link.slug)),
+  "stainless-steel-rods/": growthFormLinks.filter((link) => /hex|square-bars|bright/.test(link.slug)),
+  "stainless-steel-pipes/": growthFormLinks.filter((link) => /pipes/.test(link.slug)),
+  "stainless-steel-tubes/": growthFormLinks.filter((link) => /pipes/.test(link.slug)),
+  "stainless-steel-flanges/": growthGradeLinks,
+  "stainless-steel-fittings/": growthGradeLinks,
+  "ss-304/": growthFormLinks,
+  "ss-316/": [...growthFormLinks, ...growthGradeLinks],
+  "ss-316l/": growthGradeLinks,
+  "ss-310/": growthGradeLinks,
+  "stainless-steel-suppliers-chennai/": [...growthFormLinks, ...growthGradeLinks]
+};
+const growthTouchedSlugs = new Set([...Object.keys(growthHubMap), ...richGrades.map((g) => g.slug), ...newForms.map((f) => f.slug), "site-map/"]);
+
+function growthHubBlock(slug) {
+  const links = growthHubMap[slug];
+  if (!links || !links.length) return "";
+  return hubSection(
+    "More forms and special grades",
+    "Hex, Square and Bright Bars, Seamless and ERW Pipes, Duplex and 904L",
+    "Bharat Metals also supplies these stainless steel forms and special grades from Chennai. Open a page for sizes, standards and what to send for a quote.",
+    compactCardGrid(links, (item) => item.slug, (item) => item.name)
+  );
+}
+
+function bulletList(items) {
+  return `<ul>${items.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>`;
+}
+
+function buildGrowthPages() {
+  richGrades.forEach((grade) => {
+    addGeneratedPage({
+      slug: grade.slug,
+      type: "additional-grade",
+      lastmod: growthDate,
+      title: grade.title,
+      description: grade.description,
+      h1: grade.h1,
+      eyebrow: "Special grade",
+      intro: grade.quick.split(". ")[0] + ".",
+      image: stainlessMaterialImage,
+      imageAlt: `${grade.name} stainless steel supplied by Bharat Metals Chennai`,
+      breadcrumbs: [{ name: "Stainless Steel", slug: "stainless-steel/" }],
+      body:
+        quickAnswer(grade.quick) +
+        proseSection(`${grade.name} overview`, grade.overview) +
+        proseSection(
+          `${grade.name} chemical composition`,
+          [compositionNote, ...(grade.compositionExtra ? [grade.compositionExtra] : [])],
+          dataTable(["Element", "Limit (% by weight)"], grade.composition)
+        ) +
+        pageSection(`${grade.name} standards and equivalents`, `Use these references when writing the purchase specification for ${grade.name}.`, dataTable(["Item", "Reference"], grade.standards)) +
+        pageSection(`${grade.name} forms supplied`, `Bharat Metals quotes ${grade.name} in the following forms. Send the standard, size and quantity for each item.`, bulletList(grade.forms)) +
+        pageSection(`Where ${grade.name} is used`, grade.uses) +
+        proseSection(`How Bharat Metals supplies ${grade.name}`, [
+          sourcingNote,
+          "Bharat Metals has been a stainless steel dealer in Chennai since 1986 and supplies buyers across Tamil Nadu and nearby industrial areas of Puducherry, Andhra Pradesh, Karnataka and Kerala. Material Test Certificates and third party inspection can be arranged when requested with the enquiry."
+        ]) +
+        relatedMoneySection([
+          ...growthGradeLinks.filter((link) => link.slug !== grade.slug),
+          { name: "SS 316L", slug: "ss-316l/" },
+          { name: "Stainless Steel Equivalent Grades", slug: "stainless-steel-equivalent-grades/" },
+          { name: "Request Quote", slug: "request-quote/" }
+        ]) +
+        rfqBlock(grade.name) +
+        ctaBlock(grade.name),
+      faq: grade.faq
+    });
+  });
+
+  newForms.forEach((form) => {
+    addGeneratedPage({
+      slug: form.slug,
+      type: "product-form",
+      lastmod: growthDate,
+      title: form.title,
+      description: form.description,
+      h1: form.h1,
+      eyebrow: "Stainless steel product",
+      intro: form.quick.split(". ")[0] + ".",
+      image: form.pipe ? formImage(formBySlug("pipes")) : stainlessMaterialImage,
+      imageAlt: `${form.name} supplied by Bharat Metals Chennai`,
+      breadcrumbs: [{ name: "Products", slug: "products/" }, form.parent],
+      body:
+        quickAnswer(form.quick) +
+        proseSection(`About ${form.short}`, form.overview) +
+        pageSection(`${form.name}: sizes, grades and standards`, "Commonly requested range. Availability for the exact grade, size and quantity is confirmed with the quotation.", dataTable(["Parameter", "Details"], form.specs)) +
+        pageSection(`Where ${form.short} are used`, form.uses) +
+        proseSection(`How Bharat Metals supplies ${form.short}`, [
+          "Bharat Metals is a stainless steel dealer, stockist and supplier in Chennai since 1986. It does not manufacture material. Regular requirements are met from Chennai stock and market sourcing, and special sizes or grades are arranged through the supply network in Chennai and Mumbai.",
+          "Supply covers Chennai and its industrial areas such as Ambattur, Guindy, Sriperumbudur and Oragadam, the rest of Tamil Nadu including Coimbatore, Hosur, Trichy, Madurai and Salem, and nearby states. Cutting, packing, transport booking and Material Test Certificates can be arranged on request."
+        ]) +
+        relatedMoneySection([form.parent, ...form.related, { name: "Request Quote", slug: "request-quote/" }]) +
+        rfqBlock(form.short) +
+        ctaBlock(form.short),
+      faq: form.faq
+    });
+  });
+}
+
+function writeLlmsTxt(uniquePages) {
+  const link = (name, slug) => `- [${name}](${finalUrl(slug)})`;
+  const lines = [
+    "# Bharat Metals",
+    "",
+    "> Bharat Metals is a stainless steel dealer, stockist, supplier and wholesaler in Chennai, Tamil Nadu, India, established in 1986. It supplies stainless steel sheets, plates, coils, pipes, tubes, rods, bars, angles, flats, channels, flanges and fittings to buyers across Tamil Nadu and nearby states. It is not a manufacturer.",
+    "",
+    "## Key facts",
+    "",
+    `- Business name: ${site.name}`,
+    "- Type: stainless steel dealer, stockist, supplier and wholesaler (not a manufacturer)",
+    `- Established: ${site.established}`,
+    `- Address: ${site.addressLines.join(" ")}`,
+    `- Phone and WhatsApp: ${site.phone}`,
+    `- Email: ${site.email}`,
+    "- Hours: 10 AM to 6 PM, Monday to Saturday; closed Sunday",
+    "- Regular grades: SS 202, 304, 304L, 310, 316, 316L, 410, 420, 430",
+    "- Special grades against order: SS 321, 904L, Duplex 2205, Super Duplex 2507, 17-4PH and others",
+    "- Other metals: aluminium, brass and copper",
+    "- Supply area: Chennai and all of Tamil Nadu; Puducherry, Andhra Pradesh, Karnataka and Kerala",
+    "- Services: cutting, polishing, PVC coating, packing, transport booking, Material Test Certificates on request",
+    "- Prices: quoted per enquiry; stainless steel rates change with the market, so no fixed prices are published",
+    "",
+    "## Main pages",
+    "",
+    link("Stainless steel dealers in Chennai (home)", ""),
+    link("Stainless steel suppliers in Chennai", "stainless-steel-suppliers-chennai/"),
+    link("Products", "products/"),
+    link("Stainless steel grades and forms", "stainless-steel/"),
+    link("Technical data", "technical-data/"),
+    link("Locations served", "locations-we-serve/"),
+    link("Request a quote", "request-quote/"),
+    link("Contact", "contact-us/"),
+    "",
+    "## Products",
+    "",
+    ...forms.map((form) => link(form.name, `${form.slug}/`)),
+    ...newForms.map((form) => link(form.name, form.slug)),
+    "",
+    "## Grades",
+    "",
+    ...grades.map((grade) => link(grade.name, `${grade.slug}/`)),
+    ...richGrades.map((grade) => link(grade.name, grade.slug)),
+    "",
+    "## Full index",
+    "",
+    link("Human-readable sitemap", "site-map/"),
+    `- [XML sitemap](${site.finalDomain}sitemap.xml)`,
+    ""
+  ];
+  fs.writeFileSync(path.join(root, "llms.txt"), lines.join("\n"));
+}
+
 function buildCompetitorDefeatPages() {
   buildJindalPages();
   buildPricePages();
@@ -2293,6 +2457,7 @@ function buildCompetitorDefeatPages() {
   buildFinishIntentPages();
   buildMicroLocationPages();
   buildCityProductMoneyPages();
+  buildGrowthPages();
 }
 
 function buildCorePages() {
@@ -3901,11 +4066,11 @@ function applyBuildMarkersToFiles() {
   return htmlFiles.length;
 }
 function writeSitemap(uniquePages) {
-  const urls = [{ slug: "", priority: "1.0" }, ...uniquePages.map((page) => ({ slug: page.slug, priority: page.type === "core" ? "0.9" : page.type === "city" ? "0.7" : "0.8" }))];
+  const urls = [{ slug: "", priority: "1.0" }, ...uniquePages.map((page) => ({ slug: page.slug, lastmod: page.lastmod || (growthTouchedSlugs.has(page.slug) ? growthDate : generatedAt), priority: page.type === "core" ? "0.9" : page.type === "city" ? "0.7" : "0.8" }))];
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
     .map(
       (item) =>
-        `  <url>\n    <loc>${finalUrl(item.slug)}</loc>\n    <lastmod>${generatedAt}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>${item.priority}</priority>\n  </url>`
+        `  <url>\n    <loc>${finalUrl(item.slug)}</loc>\n    <lastmod>${item.lastmod || generatedAt}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>${item.priority}</priority>\n  </url>`
     )
     .join("\n")}\n</urlset>\n`;
   fs.writeFileSync(path.join(root, "sitemap.xml"), sitemap);
@@ -4284,6 +4449,7 @@ function generate() {
   updateHomepageLinks();
   const markedFiles = applyBuildMarkersToFiles();
   const urls = writeSitemap(unique);
+  writeLlmsTxt(unique);
   const byType = writeGenerationReport(unique, urls);
   writeCompetitorReports(unique, urls);
   console.log(`Generated ${unique.length} pages plus homepage. Sitemap URLs: ${urls.length}. Build markers applied: ${markedFiles}`);
