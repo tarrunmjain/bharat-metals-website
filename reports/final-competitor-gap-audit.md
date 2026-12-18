@@ -21,12 +21,13 @@
 - Micro-location pages: 7
 - City/product/make money pages: 26
 - Blog posts in authority hub: 23
-- Sitemap count before/after: 452 -> 571
+- Sitemap count before/after: 452 -> 583
 
 ## Safety checks
 
-- Claim issues found: 0
-- No Jindal dealership, manufacturer, branch, GST, registration or owner-name issues found by the sprint scan.
+- Claim issues found: 2
+- hastelloy-c276/: restricted business detail issue
+- hastelloy-c22/: restricted business detail issue
 
 ## Remaining gaps
 

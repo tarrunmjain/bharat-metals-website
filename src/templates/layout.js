@@ -76,6 +76,27 @@ const portfolioMenu = [
     ]
   },
   {
+    label: "Special Alloys",
+    href: "special-alloys/",
+    items: [
+      ["Duplex 2205", "duplex-2205/"],
+      ["Super Duplex 2507", "super-duplex-2507/"],
+      ["SS 904L", "ss-904l/"],
+      ["17-4PH", "17-4ph-stainless-steel/"],
+      ["SMO 254", "smo-254/"],
+      ["Inconel 600", "inconel-600/"],
+      ["Inconel 625", "inconel-625/"],
+      ["Inconel 718", "inconel-718/"],
+      ["Incoloy 800", "incoloy-800/"],
+      ["Incoloy 825", "incoloy-825/"],
+      ["Monel 400", "monel-400/"],
+      ["Monel K500", "monel-k500/"],
+      ["Hastelloy C276", "hastelloy-c276/"],
+      ["Hastelloy C22", "hastelloy-c22/"],
+      ["Alloy 20", "alloy-20/"]
+    ]
+  },
+  {
     label: "Aluminium",
     href: "aluminium/",
     items: [

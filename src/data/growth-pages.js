@@ -218,7 +218,7 @@ const newForms = [
       "Seamless pipe is made by piercing a solid billet and then rolling or drawing it to size, so the wall is uniform all round with no welded joint. This is why pressure piping, steam lines, hydraulic lines and chemical process lines usually call for seamless pipe.",
       "For low-pressure water, structural or decorative work a welded (ERW) pipe is normally enough and costs less. If your drawing or purchase specification says seamless, or the line is under pressure, order seamless."
     ],
-    specs: [["Size basis", "Nominal bore (NB) and schedule"], ["Commonly requested sizes", "1/2 inch NB to 8 inch NB; larger sizes on request"], ["Schedules", "Sch 10, Sch 40, Sch 80, Sch 160"], ["Grades", "SS 304, 304L, 316, 316L, 310S, 321; duplex against order"], ["Standards", "ASTM A312 / ASME SA312; ASTM A790 for duplex"], ["Lengths", "Single or double random lengths, usually about 6 metres"], ["Ends", "Plain end or bevelled end"], ["Documents", "Material Test Certificate on request"]],
+    specs: [["Size basis", "Nominal bore (NB) and schedule"], ["Commonly requested sizes", "Tube sizes from 6 mm OD up to 12 inch NB pipe"], ["Schedules", "Sch 10, Sch 40, Sch 80, Sch 160; tubes by OD and wall thickness"], ["Grades", "SS 304, 304L, 316, 316L, 310S, 321; duplex against order"], ["Standards", "ASTM A312 / ASME SA312; ASTM A790 for duplex"], ["Lengths", "Single or double random lengths, usually about 6 metres"], ["Ends", "Plain end or bevelled end"], ["Documents", "Material Test Certificate on request"]],
     uses: "Process and pressure piping in chemical, pharma, food and dairy plants, steam and condensate lines, hydraulic lines, boilers and heat exchangers, and oil and gas service.",
     related: [{ name: "Stainless Steel ERW Welded Pipes", slug: "stainless-steel-erw-pipes/" }, { name: "Stainless Steel Square and Rectangular Pipes", slug: "stainless-steel-square-rectangular-pipes/" }, { name: "ASTM A312 Stainless Steel Pipes Chennai", slug: "astm-a312-stainless-steel-pipes-chennai/" }, { name: "SS 304 Pipes", slug: "ss-304-pipes/" }, { name: "SS 316 Pipes", slug: "ss-316-pipes/" }, { name: "Stainless Steel Flanges", slug: "stainless-steel-flanges/" }, { name: "Stainless Steel Fittings", slug: "stainless-steel-fittings/" }],
     faq: [
@@ -244,7 +244,7 @@ const newForms = [
       "Welded pipe is made by forming stainless steel strip into a round and welding the seam along its length. It is the economical choice for water, air, low-pressure process lines, structural work, railings and furniture, and it is available in a much wider range of sizes and thin walls than seamless pipe.",
       "There are two families. Industrial pipe is ordered by NB and schedule to ASTM A312 with an annealed and pickled finish. Ornamental or polished pipe is ordered by outside diameter and wall thickness to ASTM A554 with a mirror, satin or matt finish for railings and interiors."
     ],
-    specs: [["Size basis", "NB and schedule (industrial) or OD and thickness (ornamental)"], ["Commonly requested industrial sizes", "1/2 inch NB to 12 inch NB, Sch 5 to Sch 40"], ["Commonly requested ornamental sizes", "12.7 mm to 101.6 mm OD, 0.8 mm to 3 mm thickness"], ["Grades", "SS 304, 304L, 316, 316L, 202"], ["Finish", "Annealed and pickled; mirror, satin or matt polished"], ["Standards", "ASTM A312 (industrial); ASTM A554 (ornamental)"], ["Lengths", "Usually 6 metres"], ["Documents", "Material Test Certificate on request"]],
+    specs: [["Size basis", "NB and schedule (industrial) or OD and thickness (ornamental)"], ["Commonly requested industrial sizes", "1/2 inch NB to 20 inch NB, Sch 5 to Sch 40"], ["Commonly requested ornamental sizes", "12.7 mm to 101.6 mm OD, 0.8 mm to 3 mm thickness"], ["Grades", "SS 304, 304L, 316, 316L, 202"], ["Finish", "Annealed and pickled; mirror, satin or matt polished"], ["Standards", "ASTM A312 (industrial); ASTM A554 (ornamental)"], ["Lengths", "Usually 6 metres"], ["Documents", "Material Test Certificate on request"]],
     uses: "Water and utility lines, low-pressure process piping, food and dairy lines, railings and balustrades, furniture and interiors, structural frames and general fabrication.",
     related: [{ name: "Stainless Steel Seamless Pipes", slug: "stainless-steel-seamless-pipes/" }, { name: "Stainless Steel Square and Rectangular Pipes", slug: "stainless-steel-square-rectangular-pipes/" }, { name: "Polished Stainless Steel Pipes Chennai", slug: "polished-stainless-steel-pipes-chennai/" }, { name: "SS Railing Pipes Chennai", slug: "ss-railing-pipes-chennai/" }, { name: "SS 304 Pipes", slug: "ss-304-pipes/" }, { name: "SS 202 Pipes", slug: "ss-202-pipes/" }],
     faq: [
@@ -301,13 +301,16 @@ const moneyPageLeads = {
             ["Sheets", "202, 304, 304L, 316, 316L, 310S, 430", "0.3 mm to 6 mm thick; 4 x 8 ft, 1250 x 2500 mm, 5 x 10 ft"],
             ["Plates", "304, 304L, 316, 316L, 310S", "6 mm to 50 mm thick; cut to size"],
             ["Coils and strips", "202, 304, 316, 430", "0.3 mm to 3 mm thick; slit widths on request"],
-            ["Pipes (seamless and welded)", "304, 304L, 316, 316L, 310S, 321", "1/2 inch NB to 12 inch NB; Sch 5 to Sch 160"],
+            ["Seamless pipes", "304, 304L, 316, 316L, 310S, 321", "Up to 12 inch NB; Sch 10 to Sch 160"],
+            ["Welded (ERW) pipes", "304, 304L, 316, 316L, 202", "1/2 inch NB to 20 inch NB; Sch 5 to Sch 40"],
+            ["Tubes (seamless and welded)", "304, 304L, 316, 316L", "6 mm to 101.6 mm OD; wall thickness as required"],
             ["Polished and ornamental pipes", "202, 304, 316", "12.7 mm to 101.6 mm OD; round, square and rectangular"],
             ["Round bars and rods", "202, 303, 304, 316, 410, 420, 431", "3 mm to 300 mm diameter"],
             ["Hex, square and flat bars", "202, 304, 316, 410", "6 mm to 100 mm; flats 12 x 3 mm to 150 x 25 mm"],
             ["Angles and channels", "202, 304, 316", "20 x 20 x 3 mm to 100 x 100 x 10 mm"],
             ["Flanges and buttweld fittings", "304, 304L, 316, 316L", "1/2 inch to 12 inch; 150# to 600#"],
-            ["Special grades against order", "321, 904L, Duplex 2205, Super Duplex 2507, 17-4PH", "Sheets, plates, pipes and bars"]
+            ["Special grades against order", "321, 904L, Duplex 2205, Super Duplex 2507, 17-4PH", "Sheets, plates, pipes and bars"],
+            ["Nickel alloys against order", "Inconel, Incoloy, Monel, Hastelloy, Alloy 20", "Sheets, plates, pipes, bars and flanges"]
           ]
         }
       },
@@ -372,7 +375,7 @@ const moneyPageLeads = {
       {
         title: "Stainless steel pipe sizes and schedules available in Chennai",
         paragraphs: [
-          "Bharat Metals supplies seamless and welded stainless steel pipes from Chennai in SS 304, 304L, 316, 316L, 310S and 321 to ASTM A312, and polished ornamental pipes in SS 202, 304 and 316 to ASTM A554.",
+          "Bharat Metals supplies welded stainless steel pipes up to 20 inch NB and seamless pipes up to 12 inch NB from Chennai in SS 304, 304L, 316, 316L, 310S and 321 to ASTM A312, and polished ornamental pipes in SS 202, 304 and 316 to ASTM A554.",
           "Industrial pipe is ordered by nominal bore (NB) and schedule. The table shows the outside diameter and the Sch 10S and Sch 40S wall thickness for the common sizes, as per ASME B36.19. " + rangeNote
         ],
         table: {
@@ -388,7 +391,13 @@ const moneyPageLeads = {
             ["3 inch (80 NB)", "88.9 mm", "3.05 mm", "5.49 mm"],
             ["4 inch (100 NB)", "114.3 mm", "3.05 mm", "6.02 mm"],
             ["6 inch (150 NB)", "168.3 mm", "3.40 mm", "7.11 mm"],
-            ["8 inch (200 NB)", "219.1 mm", "3.76 mm", "8.18 mm"]
+            ["8 inch (200 NB)", "219.1 mm", "3.76 mm", "8.18 mm"],
+            ["10 inch (250 NB)", "273.0 mm", "4.19 mm", "9.27 mm"],
+            ["12 inch (300 NB)", "323.9 mm", "4.57 mm", "9.53 mm"],
+            ["14 inch (350 NB)", "355.6 mm", "4.78 mm", "9.53 mm"],
+            ["16 inch (400 NB)", "406.4 mm", "4.78 mm", "9.53 mm"],
+            ["18 inch (450 NB)", "457 mm", "4.78 mm", "9.53 mm"],
+            ["20 inch (500 NB)", "508 mm", "5.54 mm", "9.53 mm"]
           ]
         }
       },
@@ -402,7 +411,7 @@ const moneyPageLeads = {
     ],
     faq: [
       { q: "What is the outside diameter of a 1 inch NB stainless steel pipe?", a: "A 1 inch NB (25 NB) pipe has an outside diameter of 33.4 mm. The wall thickness is 2.77 mm in Sch 10S and 3.38 mm in Sch 40S." },
-      { q: "Which SS pipe sizes are available in Chennai?", a: "Industrial pipes are commonly supplied from 1/2 inch NB to 12 inch NB in Sch 5 to Sch 160, and polished pipes from 12.7 mm to 101.6 mm outside diameter. Availability for the exact size is confirmed with the quotation." },
+      { q: "Which SS pipe sizes are available in Chennai?", a: "Welded pipes are supplied from 1/2 inch NB to 20 inch NB and seamless pipes up to 12 inch NB, with tubes from 6 mm outside diameter. Polished pipes run from 12.7 mm to 101.6 mm outside diameter. Availability for the exact size is confirmed with the quotation." },
       { q: "Does Bharat Metals supply both seamless and welded SS pipes?", a: "Yes. Seamless and welded pipes to ASTM A312 and polished welded pipes to ASTM A554 are supplied from Chennai." }
     ]
   },
@@ -451,4 +460,159 @@ const moneyPageLeads = {
   }
 };
 
-module.exports = { growthDate, sourcingNote, compositionNote, richGrades, newForms, moneyPageLeads };
+// ---- Growth batch 3: nickel and special alloys ----
+const tmSpecial = "Inconel, Incoloy and Monel are trademarks of Special Metals Corporation.";
+const tmHaynes = "Hastelloy is a trademark of Haynes International.";
+const comp = (pairs) => pairs.map(([el, v]) => [el, v]);
+const alloyFaq = (a) => [
+  { q: `What is ${a.name}?`, a: a.what },
+  { q: `What is the equivalent of ${a.name}?`, a: `${a.name} is UNS ${a.uns}${a.wnr ? ` and W.Nr. ${a.wnr}` : ""}. ${a.aka ? a.aka : ""}`.trim() },
+  a.versus,
+  { q: `Does Bharat Metals keep ${a.name} in stock?`, a: `${a.name} is supplied against order. Bharat Metals arranges it through its supply network in Chennai and Mumbai and confirms availability, make and lead time with the quotation.` },
+  { q: `In which forms is ${a.name} supplied?`, a: `${a.forms.join(", ")} can be quoted. Send the standard, size, quantity and certificate requirement.` },
+  { q: `Can ${a.name} be supplied with a Material Test Certificate?`, a: "Yes. Mention the MTC requirement, for example EN 10204 3.1, and any third party inspection need when you send the enquiry." }
+];
+const alloy = (a) => ({
+  family: "alloy",
+  slug: a.slug,
+  name: a.name,
+  h1: `${a.name} Suppliers in Chennai`,
+  title: `${a.name} Suppliers in Chennai | UNS ${a.uns} ${a.titleForms || "Sheets, Pipes, Bars"}`,
+  description: `${a.name} (UNS ${a.uns}) ${a.titleForms ? a.titleForms.toLowerCase() : "sheets, plates, pipes, round bars and flanges"} supplied from Chennai against order across Tamil Nadu. Send size and quantity.`,
+  quick: `${a.what} Bharat Metals supplies ${a.name} from Chennai against order.`,
+  overview: a.overview,
+  composition: a.composition,
+  compositionNote: a.tm,
+  standards: a.standards,
+  forms: a.forms,
+  uses: a.uses,
+  summary: a.summary,
+  faq: alloyFaq(a)
+});
+const stdForms = ["Sheets and plates", "Seamless and welded pipes", "Tubes", "Round bars", "Flanges", "Buttweld fittings"];
+
+const alloyGrades = [
+  {
+    slug: "inconel-600/", name: "Inconel 600", uns: "N06600", wnr: "2.4816", tm: tmSpecial, forms: stdForms,
+    summary: "Nickel-chromium alloy for heat and corrosion up to about 1100 degrees Celsius",
+    what: "Inconel 600 (UNS N06600, W.Nr. 2.4816) is a nickel-chromium alloy with at least 72% nickel and about 15.5% chromium. It resists oxidation and carburisation at high temperature and is practically immune to chloride stress corrosion cracking.",
+    overview: ["Inconel 600 is the standard engineering alloy for parts that must stay strong and scale-free at high temperature. Its high nickel content also gives good resistance to caustic alkalis and to many organic and inorganic compounds.", "Buyers in Tamil Nadu ask for it for furnace and heat-treatment fixtures, chemical and caustic-handling equipment, thermocouple sheaths and heating-element parts."],
+    composition: [["Nickel (Ni)", "72.0 min"], ["Chromium (Cr)", "14.0 - 17.0"], ["Iron (Fe)", "6.0 - 10.0"], ["Carbon (C)", "0.15 max"], ["Manganese (Mn)", "1.00 max"], ["Silicon (Si)", "0.50 max"], ["Copper (Cu)", "0.50 max"], ["Sulphur (S)", "0.015 max"]],
+    standards: [["UNS number", "N06600"], ["W.Nr.", "2.4816"], ["Sheets and plates", "ASTM B168"], ["Seamless pipes and tubes", "ASTM B167"], ["Round bars", "ASTM B166"], ["Forgings and flanges", "ASTM B564"]],
+    uses: "Furnace muffles, retorts and heat-treatment baskets, caustic and chemical processing equipment, thermocouple sheaths, heating-element sheathing and nuclear steam-generator tubing.",
+    versus: { q: "What is the difference between Inconel 600 and Inconel 625?", a: "Inconel 600 is a nickel-chromium alloy chosen mainly for high-temperature oxidation resistance. Inconel 625 adds about 9% molybdenum and niobium, which gives much higher strength and far better resistance to pitting, crevice corrosion and sea water." }
+  },
+  {
+    slug: "inconel-625/", name: "Inconel 625", uns: "N06625", wnr: "2.4856", tm: tmSpecial, forms: stdForms,
+    summary: "Nickel-chromium-molybdenum alloy with high strength and sea-water resistance",
+    what: "Inconel 625 (UNS N06625, W.Nr. 2.4856) is a nickel-chromium-molybdenum alloy with about 21.5% chromium, 9% molybdenum and 3.6% niobium. It combines high strength without heat treatment with outstanding resistance to pitting, crevice corrosion and sea water.",
+    overview: ["Inconel 625 is used where both strength and severe corrosion resistance are needed, from cryogenic temperatures up to about 980 degrees Celsius. It is also widely used as weld overlay and filler on less resistant steels.", "In South India it is asked for by marine and offshore fabricators, chemical and petrochemical plants, pollution-control equipment makers and aerospace and power component suppliers."],
+    composition: [["Nickel (Ni)", "58.0 min"], ["Chromium (Cr)", "20.0 - 23.0"], ["Molybdenum (Mo)", "8.0 - 10.0"], ["Niobium + Tantalum (Nb + Ta)", "3.15 - 4.15"], ["Iron (Fe)", "5.0 max"], ["Cobalt (Co)", "1.0 max"], ["Carbon (C)", "0.10 max"], ["Manganese (Mn)", "0.50 max"], ["Silicon (Si)", "0.50 max"], ["Aluminium (Al)", "0.40 max"], ["Titanium (Ti)", "0.40 max"]],
+    standards: [["UNS number", "N06625"], ["W.Nr.", "2.4856"], ["Sheets and plates", "ASTM B443"], ["Seamless pipes and tubes", "ASTM B444"], ["Welded pipes", "ASTM B705"], ["Round bars", "ASTM B446"], ["Forgings and flanges", "ASTM B564"], ["Buttweld fittings", "ASTM B366"]],
+    uses: "Sea-water and offshore piping, marine hardware, chemical process equipment, flue-gas scrubbers, exhaust and turbine ducting, heat-exchanger tubing and weld overlay.",
+    versus: { q: "Is Inconel 625 better than SS 316L?", a: "For corrosion and strength, yes. Inconel 625 resists sea water, chlorides and many acids that attack SS 316L, and it is far stronger at high temperature. It also costs many times more, so it is used only where the service demands it." }
+  },
+  {
+    slug: "inconel-718/", name: "Inconel 718", uns: "N07718", wnr: "2.4668", tm: tmSpecial, titleForms: "Round Bars and Plates",
+    forms: ["Round bars", "Forged bars and rings", "Sheets and plates"],
+    summary: "Age-hardenable nickel alloy for very high strength up to about 700 degrees Celsius",
+    what: "Inconel 718 (UNS N07718, W.Nr. 2.4668) is an age-hardenable nickel-chromium alloy with about 52% nickel, 19% chromium, 5% niobium and 3% molybdenum. It keeps very high strength up to about 700 degrees Celsius and welds without cracking.",
+    overview: ["Inconel 718 is hardened by a precipitation heat treatment and is supplied solution annealed or solution annealed and aged. It is the most widely used high-strength nickel alloy for rotating and highly stressed parts.", "It is asked for mainly as round bar and forgings by aerospace, defence, oil and gas tooling and power-turbine component makers and their machine shops."],
+    composition: [["Nickel (Ni)", "50.0 - 55.0"], ["Chromium (Cr)", "17.0 - 21.0"], ["Niobium + Tantalum (Nb + Ta)", "4.75 - 5.50"], ["Molybdenum (Mo)", "2.80 - 3.30"], ["Titanium (Ti)", "0.65 - 1.15"], ["Aluminium (Al)", "0.20 - 0.80"], ["Cobalt (Co)", "1.0 max"], ["Carbon (C)", "0.08 max"], ["Iron (Fe)", "Balance"]],
+    standards: [["UNS number", "N07718"], ["W.Nr.", "2.4668"], ["Round bars and forgings", "ASTM B637 / AMS 5662 / AMS 5663"], ["Sheets and plates", "ASTM B670 / AMS 5596"], ["Oil and gas service", "API 6A CRA where specified"]],
+    uses: "Gas-turbine discs, shafts and fasteners, aerospace and rocket components, oil and gas downhole tools and wellhead parts, high-strength bolting and springs.",
+    versus: { q: "What is the difference between Inconel 625 and Inconel 718?", a: "Inconel 625 is used in the annealed condition for corrosion resistance. Inconel 718 is age hardened to much higher strength and is chosen for highly stressed parts such as shafts, discs and fasteners." }
+  },
+  {
+    slug: "incoloy-800/", name: "Incoloy 800", uns: "N08800", wnr: "1.4876", tm: tmSpecial, forms: stdForms,
+    summary: "Nickel-iron-chromium alloy, with 800H and 800HT, for high-temperature strength",
+    what: "Incoloy 800 (UNS N08800, W.Nr. 1.4876) is a nickel-iron-chromium alloy with about 32% nickel and 21% chromium. It resists oxidation and carburisation and keeps its strength during long exposure to high temperature.",
+    overview: ["The 800 series comes in three versions. Incoloy 800 is the base grade, 800H (UNS N08810) has controlled higher carbon for creep strength, and 800HT (UNS N08811) adds tighter aluminium and titanium limits for the highest creep strength.", "It is used for furnace parts, petrochemical reformer and cracker tubing, heat exchangers and heating-element sheathing."],
+    composition: [["Nickel (Ni)", "30.0 - 35.0"], ["Chromium (Cr)", "19.0 - 23.0"], ["Iron (Fe)", "39.5 min"], ["Carbon (C)", "0.10 max (800); 0.05 - 0.10 (800H)"], ["Aluminium (Al)", "0.15 - 0.60"], ["Titanium (Ti)", "0.15 - 0.60"], ["Manganese (Mn)", "1.50 max"], ["Silicon (Si)", "1.00 max"]],
+    standards: [["UNS number", "N08800 / N08810 (800H) / N08811 (800HT)"], ["W.Nr.", "1.4876 / 1.4958 / 1.4959"], ["Sheets and plates", "ASTM B409"], ["Seamless pipes and tubes", "ASTM B407"], ["Round bars", "ASTM B408"], ["Forgings and flanges", "ASTM B564"]],
+    uses: "Furnace components and radiant tubes, ethylene and reformer furnace tubing, heat exchangers, pressure vessels, heating-element sheaths and power-plant superheater parts.",
+    versus: { q: "What is the difference between Incoloy 800, 800H and 800HT?", a: "All three share the same base composition. 800H has carbon held at 0.05 to 0.10% and a coarse grain size for better creep strength. 800HT also requires aluminium plus titanium of 0.85 to 1.20% for the highest creep and rupture strength." }
+  },
+  {
+    slug: "incoloy-825/", name: "Incoloy 825", uns: "N08825", wnr: "2.4858", tm: tmSpecial, forms: stdForms,
+    summary: "Nickel-iron-chromium alloy with molybdenum and copper for acid service",
+    what: "Incoloy 825 (UNS N08825, W.Nr. 2.4858) is a nickel-iron-chromium alloy with about 42% nickel, 21.5% chromium, 3% molybdenum and 2% copper. It resists sulphuric and phosphoric acid, sea water and chloride stress corrosion cracking.",
+    overview: ["Incoloy 825 was developed for aggressive acid environments. The molybdenum and copper give resistance to reducing acids, the chromium handles oxidising conditions and titanium stabilises it against intergranular attack after welding.", "It is asked for by chemical and fertiliser plants, acid-pickling lines, oil and gas piping projects and pollution-control equipment makers."],
+    composition: [["Nickel (Ni)", "38.0 - 46.0"], ["Chromium (Cr)", "19.5 - 23.5"], ["Iron (Fe)", "22.0 min"], ["Molybdenum (Mo)", "2.5 - 3.5"], ["Copper (Cu)", "1.5 - 3.0"], ["Titanium (Ti)", "0.6 - 1.2"], ["Carbon (C)", "0.05 max"], ["Manganese (Mn)", "1.00 max"], ["Silicon (Si)", "0.50 max"], ["Aluminium (Al)", "0.20 max"]],
+    standards: [["UNS number", "N08825"], ["W.Nr.", "2.4858"], ["Sheets and plates", "ASTM B424"], ["Seamless pipes and tubes", "ASTM B423"], ["Welded pipes", "ASTM B705"], ["Round bars", "ASTM B425"], ["Forgings and flanges", "ASTM B564"]],
+    uses: "Sulphuric and phosphoric acid equipment, pickling tanks and heating coils, oil and gas flowlines, sea-water heat exchangers, pollution-control scrubbers and nuclear fuel reprocessing.",
+    versus: { q: "What is the difference between Incoloy 825 and SS 904L?", a: "Both are used for sulphuric acid service. Incoloy 825 has much more nickel, about 42% against 25%, so it resists chloride stress corrosion cracking and stronger acid conditions better. SS 904L is the more economical choice for milder duty." }
+  },
+  {
+    slug: "monel-400/", name: "Monel 400", uns: "N04400", wnr: "2.4360", tm: tmSpecial, forms: stdForms,
+    summary: "Nickel-copper alloy for sea water, hydrofluoric acid and alkalis",
+    what: "Monel 400 (UNS N04400, W.Nr. 2.4360) is a nickel-copper alloy with at least 63% nickel and about 31% copper. It has excellent resistance to sea water, hydrofluoric acid, alkalis and many reducing acids.",
+    overview: ["Monel 400 is tough over a wide temperature range and is one of the few alloys that withstands hydrofluoric acid and fast-flowing sea water. It is hardened only by cold working.", "It is asked for by marine and shipbuilding suppliers, salt and chlor-alkali plants, pump and valve makers and heat-exchanger fabricators along the Tamil Nadu coast."],
+    composition: [["Nickel (Ni)", "63.0 min"], ["Copper (Cu)", "28.0 - 34.0"], ["Iron (Fe)", "2.5 max"], ["Manganese (Mn)", "2.00 max"], ["Carbon (C)", "0.30 max"], ["Silicon (Si)", "0.50 max"], ["Sulphur (S)", "0.024 max"]],
+    standards: [["UNS number", "N04400"], ["W.Nr.", "2.4360"], ["Sheets and plates", "ASTM B127"], ["Seamless pipes and tubes", "ASTM B165"], ["Round bars", "ASTM B164"], ["Forgings and flanges", "ASTM B564"], ["Buttweld fittings", "ASTM B366"]],
+    uses: "Marine and sea-water piping, pump shafts and valve trim, heat-exchanger and condenser tubing, hydrofluoric acid alkylation units, salt-plant and chlor-alkali equipment.",
+    versus: { q: "What is the difference between Monel 400 and Monel K500?", a: "Monel K500 has the same corrosion resistance as Monel 400 with added aluminium and titanium, so it can be age hardened to about two to three times the strength. K500 is chosen for shafts, fasteners and springs." }
+  },
+  {
+    slug: "monel-k500/", name: "Monel K500", uns: "N05500", wnr: "2.4375", tm: tmSpecial, titleForms: "Round Bars and Shafts",
+    forms: ["Round bars", "Forged bars and shafts", "Sheets and plates"],
+    summary: "Age-hardenable nickel-copper alloy for marine shafts and fasteners",
+    what: "Monel K500 (UNS N05500, W.Nr. 2.4375) is an age-hardenable nickel-copper alloy with about 30% copper plus aluminium and titanium. It has the corrosion resistance of Monel 400 with roughly two to three times the strength.",
+    overview: ["Monel K500 is strengthened by a precipitation heat treatment and stays non-magnetic even at very low temperature. It is used where sea-water resistance and high strength are needed in the same part.", "It is asked for mainly as round bar by marine, pump, valve and oil and gas component makers."],
+    composition: [["Nickel (Ni)", "63.0 min"], ["Copper (Cu)", "27.0 - 33.0"], ["Aluminium (Al)", "2.30 - 3.15"], ["Titanium (Ti)", "0.35 - 0.85"], ["Iron (Fe)", "2.0 max"], ["Manganese (Mn)", "1.50 max"], ["Carbon (C)", "0.25 max"], ["Silicon (Si)", "0.50 max"]],
+    standards: [["UNS number", "N05500"], ["W.Nr.", "2.4375"], ["Round bars and forgings", "ASTM B865"], ["Sheets and plates", "As per purchase specification"], ["Common supply conditions", "Annealed; annealed and aged"]],
+    uses: "Marine propeller and pump shafts, fasteners and springs, valve trim, oil-well drill collars and instruments, doctor blades and scrapers.",
+    versus: { q: "Is Monel K500 magnetic?", a: "No. Monel K500 is non-magnetic down to very low temperatures, which is one reason it is used for instrument and oil-well survey parts." }
+  },
+  {
+    slug: "hastelloy-c276/", name: "Hastelloy C276", uns: "N10276", wnr: "2.4819", tm: tmHaynes, forms: stdForms,
+    summary: "Nickel-molybdenum-chromium alloy for the most severe chemical service",
+    what: "Hastelloy C276 (UNS N10276, W.Nr. 2.4819) is a nickel-molybdenum-chromium alloy with about 16% molybdenum, 15.5% chromium and 4% tungsten. It resists a very wide range of severe chemicals, including wet chlorine, hypochlorite and hot contaminated acids.",
+    overview: ["Hastelloy C276 is one of the most versatile corrosion-resistant alloys available. Its very low carbon and silicon content prevents grain-boundary attack in the as-welded condition, so welded equipment can go into service without heat treatment.", "It is asked for by chemical, pharma and API plants, flue-gas desulphurisation projects, pulp and paper bleach plants and waste-treatment equipment makers."],
+    composition: [["Nickel (Ni)", "Balance (about 57)"], ["Molybdenum (Mo)", "15.0 - 17.0"], ["Chromium (Cr)", "14.5 - 16.5"], ["Iron (Fe)", "4.0 - 7.0"], ["Tungsten (W)", "3.0 - 4.5"], ["Cobalt (Co)", "2.5 max"], ["Manganese (Mn)", "1.00 max"], ["Vanadium (V)", "0.35 max"], ["Silicon (Si)", "0.08 max"], ["Carbon (C)", "0.010 max"]],
+    standards: [["UNS number", "N10276"], ["W.Nr.", "2.4819"], ["Sheets and plates", "ASTM B575"], ["Seamless pipes and tubes", "ASTM B622"], ["Welded pipes", "ASTM B619"], ["Round bars", "ASTM B574"], ["Forgings and flanges", "ASTM B564"], ["Buttweld fittings", "ASTM B366"]],
+    uses: "Chemical reactors, columns and heat exchangers, pharma and API process equipment, flue-gas desulphurisation scrubbers and ducting, chlorine and bleach handling, sour-gas service.",
+    versus: { q: "What is the difference between Hastelloy C276 and Hastelloy C22?", a: "Hastelloy C22 has more chromium, about 21% against 15.5%, which gives better resistance to oxidising acids and to pitting. Hastelloy C276 has more molybdenum and is the usual choice for reducing conditions. Both cover a very wide range of chemicals." }
+  },
+  {
+    slug: "hastelloy-c22/", name: "Hastelloy C22", uns: "N06022", wnr: "2.4602", tm: tmHaynes, forms: stdForms,
+    summary: "Nickel-chromium-molybdenum alloy with the best all-round pitting resistance",
+    what: "Hastelloy C22 (UNS N06022, W.Nr. 2.4602) is a nickel-chromium-molybdenum alloy with about 21% chromium, 13.5% molybdenum and 3% tungsten. It resists both oxidising and reducing acids and has outstanding resistance to pitting and crevice corrosion.",
+    overview: ["Hastelloy C22 is chosen for mixed or changing process streams where one alloy must handle oxidising and reducing chemicals. It is also used as a universal weld filler for other nickel alloys.", "It is asked for by pharma and fine-chemical plants, pesticide and chlorination units, flue-gas scrubber projects and waste-incineration equipment makers."],
+    composition: [["Nickel (Ni)", "Balance (about 56)"], ["Chromium (Cr)", "20.0 - 22.5"], ["Molybdenum (Mo)", "12.5 - 14.5"], ["Tungsten (W)", "2.5 - 3.5"], ["Iron (Fe)", "2.0 - 6.0"], ["Cobalt (Co)", "2.5 max"], ["Manganese (Mn)", "0.50 max"], ["Vanadium (V)", "0.35 max"], ["Silicon (Si)", "0.08 max"], ["Carbon (C)", "0.015 max"]],
+    standards: [["UNS number", "N06022"], ["W.Nr.", "2.4602"], ["Sheets and plates", "ASTM B575"], ["Seamless pipes and tubes", "ASTM B622"], ["Welded pipes", "ASTM B619"], ["Round bars", "ASTM B574"], ["Forgings and flanges", "ASTM B564"]],
+    uses: "Pharma and fine-chemical reactors, chlorination and pesticide plants, acid pickling, flue-gas scrubbers, waste incineration and bleach-plant equipment.",
+    versus: { q: "Is Hastelloy C22 better than Hastelloy C276?", a: "Hastelloy C22 is better in oxidising acids and against pitting because of its higher chromium. Hastelloy C276 is slightly better in strongly reducing conditions. The right choice depends on the process chemistry." }
+  },
+  {
+    slug: "alloy-20/", name: "Alloy 20", uns: "N08020", wnr: "2.4660", tm: "Alloy 20 is also sold as Carpenter 20Cb-3, a trademark of Carpenter Technology.", forms: stdForms,
+    summary: "Nickel-iron-chromium alloy developed for sulphuric acid service",
+    what: "Alloy 20 (UNS N08020, W.Nr. 2.4660) is a nickel-iron-chromium alloy with about 35% nickel, 20% chromium, 3.5% copper and 2.5% molybdenum, stabilised with niobium. It was developed for sulphuric acid service and also resists chloride stress corrosion cracking.",
+    overview: ["Alloy 20 sits between the stainless steels and the nickel alloys in cost and performance. The niobium addition prevents sensitisation, so it can be welded and used without post-weld heat treatment.", "It is asked for by sulphuric acid, fertiliser, pharma, food and synthetic-fibre plants and by pump and valve makers."],
+    composition: [["Nickel (Ni)", "32.0 - 38.0"], ["Chromium (Cr)", "19.0 - 21.0"], ["Copper (Cu)", "3.0 - 4.0"], ["Molybdenum (Mo)", "2.0 - 3.0"], ["Niobium + Tantalum (Nb + Ta)", "8 x C min, 1.00 max"], ["Carbon (C)", "0.07 max"], ["Manganese (Mn)", "2.00 max"], ["Silicon (Si)", "1.00 max"], ["Iron (Fe)", "Balance"]],
+    standards: [["UNS number", "N08020"], ["W.Nr.", "2.4660"], ["Sheets and plates", "ASTM B463"], ["Seamless pipes and tubes", "ASTM B729"], ["Welded pipes", "ASTM B464"], ["Round bars", "ASTM B473"], ["Forgings and flanges", "ASTM B462"]],
+    uses: "Sulphuric acid plants and pickling equipment, pharma and food process vessels, synthetic rubber and fibre plants, pumps, valves and heat exchangers.",
+    versus: { q: "What is the difference between Alloy 20 and SS 316L?", a: "Alloy 20 has about three times the nickel of SS 316L plus copper, so it resists sulphuric acid and chloride stress corrosion cracking far better. SS 316L is adequate and cheaper for milder service." }
+  },
+  {
+    slug: "smo-254/", name: "SMO 254", uns: "S31254", wnr: "1.4547", tm: "254 SMO is a trademark of Outokumpu.", forms: stdForms,
+    summary: "6% molybdenum super austenitic stainless steel for sea water and chlorides",
+    what: "SMO 254 (UNS S31254, W.Nr. 1.4547) is a super austenitic stainless steel with about 20% chromium, 18% nickel, 6% molybdenum and added nitrogen. It was developed for sea water and other chloride-bearing media and is roughly twice as strong as SS 316L.",
+    overview: ["SMO 254 fills the gap between SS 316L or 904L and the nickel alloys. Its pitting resistance equivalent number is above 42, so it withstands sea water, brackish water and chlorinated process streams.", "It is asked for by desalination and sea-water cooling projects, pulp and paper bleach plants, and flue-gas cleaning and chemical equipment makers."],
+    composition: [["Chromium (Cr)", "19.5 - 20.5"], ["Nickel (Ni)", "17.5 - 18.5"], ["Molybdenum (Mo)", "6.0 - 6.5"], ["Nitrogen (N)", "0.18 - 0.25"], ["Copper (Cu)", "0.50 - 1.00"], ["Carbon (C)", "0.020 max"], ["Manganese (Mn)", "1.00 max"], ["Silicon (Si)", "0.80 max"], ["Iron (Fe)", "Balance"]],
+    standards: [["UNS number", "S31254"], ["W.Nr.", "1.4547"], ["Sheets and plates", "ASTM A240"], ["Seamless and welded pipes", "ASTM A312"], ["Round bars", "ASTM A276 / ASTM A479"], ["Forgings and flanges", "ASTM A182 F44"]],
+    uses: "Sea-water piping and heat exchangers, desalination plants, pulp and paper bleaching equipment, flue-gas desulphurisation and chemical process tanks.",
+    versus: { q: "What is the difference between SMO 254 and SS 904L?", a: "SMO 254 has more molybdenum, about 6% against 4.5%, plus nitrogen, so it resists pitting in sea water better and is stronger. SS 904L, with more nickel and copper, is preferred for sulphuric acid." }
+  }
+].map(alloy);
+
+const stainlessSpecialSummaries = {
+  "ss-904l/": ["N08904", "High-alloy austenitic stainless steel for sulphuric and phosphoric acid"],
+  "duplex-2205/": ["S31803 / S32205", "Duplex stainless steel with twice the strength of SS 316L"],
+  "super-duplex-2507/": ["S32750", "Super duplex stainless steel for sea water and chlorides"],
+  "17-4ph-stainless-steel/": ["S17400", "Precipitation-hardening stainless steel for shafts and machined parts"],
+  "ss-321/": ["S32100", "Titanium-stabilised stainless steel for high-temperature welded parts"]
+};
+richGrades.push(...alloyGrades);
+
+module.exports = { growthDate, sourcingNote, compositionNote, richGrades, newForms, moneyPageLeads, alloyGrades, stainlessSpecialSummaries };

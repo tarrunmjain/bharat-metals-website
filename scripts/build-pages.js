@@ -18,7 +18,7 @@ const {
 } = require("../src/data/site-data");
 const { renderPage, escapeHtml, googleBusinessProfileIcon, googleMapsIcon, indiaMartIcon, footerUtilityLinks, googleBusinessProfileHref, googleMapsHref, indiaMartHref } = require("../src/templates/layout");
 
-const { growthDate, sourcingNote, compositionNote, richGrades, newForms, moneyPageLeads } = require("../src/data/growth-pages");
+const { growthDate, sourcingNote, compositionNote, richGrades, newForms, moneyPageLeads, alloyGrades, stainlessSpecialSummaries } = require("../src/data/growth-pages");
 
 const root = path.resolve(__dirname, "..");
 const generatedAt = "2026-07-04";
@@ -2298,7 +2298,10 @@ function buildCityProductMoneyPages() {
 // ---- Growth batch 1 (December 2026): special grades and missing product forms ----
 const richGradeSlugs = new Set(richGrades.map((grade) => grade.slug));
 const growthFormLinks = newForms.map((form) => ({ name: form.name, slug: form.slug }));
-const growthGradeLinks = richGrades.map((grade) => ({ name: grade.name, slug: grade.slug }));
+const specialAlloysHub = { name: "Special and Nickel Alloys", slug: "special-alloys/" };
+const stainlessSpecialLinks = richGrades.filter((grade) => grade.family !== "alloy").map((grade) => ({ name: grade.name, slug: grade.slug }));
+const alloyLinks = alloyGrades.map((grade) => ({ name: grade.name, slug: grade.slug }));
+const growthGradeLinks = [...stainlessSpecialLinks, specialAlloysHub];
 const growthHubMap = {
   "stainless-steel/": [...growthFormLinks, ...growthGradeLinks],
   "products/": [...growthFormLinks, ...growthGradeLinks],
@@ -2316,7 +2319,7 @@ const growthHubMap = {
   "ss-310/": growthGradeLinks,
   "stainless-steel-suppliers-chennai/": [...growthFormLinks, ...growthGradeLinks]
 };
-const growthTouchedSlugs = new Set([...Object.keys(growthHubMap), ...richGrades.map((g) => g.slug), ...newForms.map((f) => f.slug), "site-map/"]);
+const growthTouchedSlugs = new Set(["special-alloys/", ...Object.keys(growthHubMap), ...richGrades.map((g) => g.slug), ...newForms.map((f) => f.slug), "site-map/"]);
 
 function growthHubBlock(slug) {
   const links = growthHubMap[slug];
@@ -2334,7 +2337,56 @@ function bulletList(items) {
 }
 
 function buildGrowthPages() {
+  addGeneratedPage({
+    slug: "special-alloys/",
+    type: "additional-grade",
+    lastmod: growthDate,
+    title: "Nickel Alloy and Special Alloy Suppliers in Chennai | Inconel, Monel, Hastelloy",
+    description: "Inconel, Incoloy, Monel, Hastelloy, Alloy 20, SMO 254, duplex, super duplex, 904L and 17-4PH supplied from Chennai against order across Tamil Nadu by Bharat Metals.",
+    h1: "Nickel Alloy and Special Alloy Suppliers in Chennai",
+    eyebrow: "Special alloys",
+    intro: "Bharat Metals supplies nickel alloys and special stainless grades from Chennai against order: Inconel, Incoloy, Monel, Hastelloy, Alloy 20, SMO 254, duplex, super duplex, SS 904L and 17-4PH.",
+    image: stainlessMaterialImage,
+    imageAlt: "Nickel alloy and special alloy supply by Bharat Metals Chennai",
+    breadcrumbs: [{ name: "Products", slug: "products/" }],
+    body:
+      quickAnswer("Bharat Metals, a stainless steel dealer in Chennai since 1986, also supplies nickel alloys and special corrosion-resistant and heat-resistant grades against order. These include Inconel 600, 625 and 718, Incoloy 800 and 825, Monel 400 and K500, Hastelloy C276 and C22, Alloy 20, SMO 254, Duplex 2205, Super Duplex 2507, SS 904L and 17-4PH, in sheets, plates, pipes, round bars, flanges and fittings.") +
+      proseSection(
+        "Alloys supplied",
+        ["Open an alloy page for its chemical composition, standards, forms and typical uses."],
+        dataTable(
+          ["Alloy", "UNS number", "What it is used for"],
+          [
+            ...alloyGrades.map((grade) => [grade.name, grade.standards[0][1], grade.summary]),
+            ...richGrades.filter((grade) => grade.family !== "alloy").map((grade) => [grade.name, stainlessSpecialSummaries[grade.slug][0], stainlessSpecialSummaries[grade.slug][1]])
+          ]
+        )
+      ) +
+      hubSection("Nickel alloys", "Inconel, Incoloy, Monel, Hastelloy and Alloy 20", "Nickel-based alloys for high temperature, sea water and severe chemical service.", compactCardGrid(alloyLinks, (item) => item.slug, (item) => item.name)) +
+      hubSection("Special stainless grades", "Duplex, Super Duplex, 904L, 17-4PH and SS 321", "Special stainless steel grades for higher strength, chloride and acid service.", compactCardGrid(stainlessSpecialLinks, (item) => item.slug, (item) => item.name)) +
+      proseSection("How to choose between these alloys", [
+        "For sea water and chlorides, buyers usually move up from SS 316L to Duplex 2205, then Super Duplex 2507 or SMO 254, and to Inconel 625 or Hastelloy C276 for the most severe duty.",
+        "For sulphuric and phosphoric acid, the usual steps are SS 904L, Alloy 20 and Incoloy 825. For mixed or strongly oxidising chemicals, Hastelloy C22 and C276 are the common choices.",
+        "For high temperature, SS 310S and SS 321 are followed by Incoloy 800H and Inconel 600. For high strength in shafts and fasteners, 17-4PH, Monel K500 and Inconel 718 are used. The final choice should follow the project specification or the process licensor's recommendation."
+      ]) +
+      proseSection("How Bharat Metals supplies special alloys", [
+        sourcingNote,
+        "Send the alloy, standard, product form, size, quantity and certificate requirement. Bharat Metals confirms make, lead time and price with the quotation and supplies across Tamil Nadu and nearby states, with export enquiries for Sri Lanka and the Maldives also welcome. Inconel, Incoloy and Monel are trademarks of Special Metals Corporation and Hastelloy is a trademark of Haynes International; equivalent material to the same UNS number is supplied from other mills."
+      ]) +
+      rfqBlock("special alloy") +
+      ctaBlock("special alloy"),
+    faq: [
+      { q: "Does Bharat Metals supply nickel alloys in Chennai?", a: "Yes. Inconel, Incoloy, Monel, Hastelloy and Alloy 20 are supplied from Chennai against order in sheets, plates, pipes, round bars, flanges and fittings." },
+      { q: "Are nickel alloys kept in ready stock?", a: "No. Nickel and special alloys are arranged against order through the Bharat Metals supply network in Chennai and Mumbai. Availability, make and lead time are confirmed with the quotation." },
+      { q: "Which alloy is used for sea water?", a: "Duplex 2205 and Super Duplex 2507 are the common choices, with SMO 254, Monel 400 and Inconel 625 used for more severe sea-water duty." },
+      { q: "Which alloy is used for sulphuric acid?", a: "SS 904L, Alloy 20 and Incoloy 825 are the usual choices for sulphuric acid, depending on concentration and temperature. Hastelloy C276 is used for the most severe conditions." },
+      { q: "Can special alloys be supplied with a Material Test Certificate?", a: "Yes. Mention the MTC requirement, for example EN 10204 3.1, and any third party inspection need when you send the enquiry." },
+      { q: "Does Bharat Metals supply genuine Inconel and Hastelloy brand material?", a: "Material is supplied to the UNS number and ASTM standard in the purchase order, from the mill agreed in the quotation. If a specific brand or mill is required, mention it in the enquiry." }
+    ]
+  });
+
   richGrades.forEach((grade) => {
+    const isAlloy = grade.family === "alloy";
     addGeneratedPage({
       slug: grade.slug,
       type: "additional-grade",
@@ -2342,17 +2394,17 @@ function buildGrowthPages() {
       title: grade.title,
       description: grade.description,
       h1: grade.h1,
-      eyebrow: "Special grade",
+      eyebrow: isAlloy ? "Nickel and special alloy" : "Special grade",
       intro: grade.quick.split(". ")[0] + ".",
       image: stainlessMaterialImage,
-      imageAlt: `${grade.name} stainless steel supplied by Bharat Metals Chennai`,
-      breadcrumbs: [{ name: "Stainless Steel", slug: "stainless-steel/" }],
+      imageAlt: isAlloy ? `${grade.name} alloy supplied by Bharat Metals Chennai` : `${grade.name} stainless steel supplied by Bharat Metals Chennai`,
+      breadcrumbs: isAlloy ? [specialAlloysHub] : [{ name: "Stainless Steel", slug: "stainless-steel/" }],
       body:
         quickAnswer(grade.quick) +
         proseSection(`${grade.name} overview`, grade.overview) +
         proseSection(
           `${grade.name} chemical composition`,
-          [compositionNote, ...(grade.compositionExtra ? [grade.compositionExtra] : [])],
+          [compositionNote, ...(grade.compositionExtra ? [grade.compositionExtra] : []), ...(grade.compositionNote ? [grade.compositionNote + " Equivalent material to the same UNS number is supplied from other mills."] : [])],
           dataTable(["Element", "Limit (% by weight)"], grade.composition)
         ) +
         pageSection(`${grade.name} standards and equivalents`, `Use these references when writing the purchase specification for ${grade.name}.`, dataTable(["Item", "Reference"], grade.standards)) +
@@ -2363,7 +2415,8 @@ function buildGrowthPages() {
           "Bharat Metals has been a stainless steel dealer in Chennai since 1986 and supplies buyers across Tamil Nadu and nearby industrial areas of Puducherry, Andhra Pradesh, Karnataka and Kerala. Material Test Certificates and third party inspection can be arranged when requested with the enquiry."
         ]) +
         relatedMoneySection([
-          ...growthGradeLinks.filter((link) => link.slug !== grade.slug),
+          specialAlloysHub,
+          ...(isAlloy ? alloyLinks : stainlessSpecialLinks).filter((link) => link.slug !== grade.slug),
           { name: "SS 316L", slug: "ss-316l/" },
           { name: "Stainless Steel Equivalent Grades", slug: "stainless-steel-equivalent-grades/" },
           { name: "Request Quote", slug: "request-quote/" }
@@ -2421,7 +2474,9 @@ function writeLlmsTxt(uniquePages) {
     `- Email: ${site.email}`,
     "- Hours: 10 AM to 6 PM, Monday to Saturday; closed Sunday",
     "- Regular grades: SS 202, 304, 304L, 310, 316, 316L, 410, 420, 430",
-    "- Special grades against order: SS 321, 904L, Duplex 2205, Super Duplex 2507, 17-4PH and others",
+    "- Special grades against order: SS 321, 904L, Duplex 2205, Super Duplex 2507, 17-4PH, SMO 254",
+    "- Nickel alloys against order: Inconel 600, 625, 718; Incoloy 800, 825; Monel 400, K500; Hastelloy C276, C22; Alloy 20",
+    "- Not supplied: mild steel and carbon steel",
     "- Other metals: aluminium, brass and copper",
     "- Supply area: Chennai and all of Tamil Nadu; Puducherry, Andhra Pradesh, Karnataka and Kerala",
     "- Services: cutting, polishing, PVC coating, packing, transport booking, Material Test Certificates on request",
@@ -2432,6 +2487,7 @@ function writeLlmsTxt(uniquePages) {
     link("Stainless steel dealers in Chennai (home)", ""),
     link("Stainless steel suppliers in Chennai", "stainless-steel-suppliers-chennai/"),
     link("Products", "products/"),
+    link("Nickel and special alloys", "special-alloys/"),
     link("Stainless steel grades and forms", "stainless-steel/"),
     link("Technical data", "technical-data/"),
     link("Locations served", "locations-we-serve/"),
