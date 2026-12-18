@@ -664,4 +664,146 @@ const metaOverrides = {
 };
 const homeDescription = "Stainless steel dealers in Chennai since 1986. SS 202, 304 and 316 sheets, plates, pipes, rods, bars, flanges and fittings, cut to size with MTC. Call +91 99412 33888.";
 
+// ---- Growth batch 5: aluminium, copper and brass with real grades and sizes ----
+const againstOrderNote = "Bharat Metals is mainly a stainless steel dealer. Aluminium, copper and brass are supplied from Chennai market stock or against order, and availability for the exact grade, size and quantity is confirmed with the quotation.";
+const nonFerrous = {
+  aluminium: {
+    name: "Aluminium",
+    titleGrades: "6061, 6082, 5052, 1100",
+    density: "2.70 to 2.81 g/cm3 depending on grade (2.70 for 6061)",
+    gradeHeaders: ["Grade", "Common temper", "Nearest IS designation", "What it is used for"],
+    grades: [
+      ["1100", "O, H14", "19000", "Commercially pure aluminium for sheet-metal work, utensils, nameplates and chemical equipment"],
+      ["3003", "H14", "31000", "General sheet metal, roofing, cladding, cookware and tanks"],
+      ["5052", "H32", "52000", "Marine and sheet-metal fabrication, fuel tanks, panels and enclosures"],
+      ["5083", "H111, H116, H321", "54300", "Shipbuilding, pressure vessels, tankers and cryogenic equipment"],
+      ["6061", "T6, T651", "65032", "Structural parts, jigs, fixtures, machined components and frames"],
+      ["6063", "T5, T6", "63400", "Extruded sections, architectural profiles, pipes and tubes"],
+      ["6082", "T6, T651", "64430", "High-strength structural and machined parts"],
+      ["7075", "T6, T651", "76528", "Aerospace parts, moulds, tooling and other very high strength components"],
+      ["2014", "T6, T651", "24345", "High-strength machined and forged components"]
+    ],
+    guidance: [
+      "For bending and sheet-metal work choose 1100, 3003 or 5052. For marine and tanker work choose 5052 or 5083. For machining and structural parts choose 6061-T6 or 6082-T6. For the highest strength choose 7075-T6 or 2014-T6, which do not weld well.",
+      "Aluminium 6061-T6 has a typical tensile strength of about 310 MPa and yield strength of about 275 MPa, with magnesium 0.8 to 1.2% and silicon 0.4 to 0.8%. It machines, welds and anodises well, which is why it is the most widely asked-for engineering grade."
+    ],
+    forms: {
+      Sheets: ["0.5 mm to 6 mm thick", "4 x 8 ft (1219 x 2438 mm), 1250 x 2500 mm, 1500 x 3000 mm", "1100, 3003, 5052, 5083, 6061"],
+      Plates: ["6 mm to 150 mm thick", "Standard plates and cut-to-size blocks", "5052, 5083, 6061, 6082, 7075"],
+      Coils: ["0.3 mm to 3 mm thick", "Widths up to 1250 mm; slit coils on request", "1100, 3003, 5052"],
+      Pipes: ["6 mm to 200 mm outside diameter", "Round, square and rectangular tubes; 3 to 6 metre lengths", "6061, 6063, 6082"],
+      Flats: ["12 x 3 mm to 150 x 25 mm", "3 to 6 metre lengths; cut pieces on request", "6061, 6063, 6082"],
+      Rods: ["6 mm to 300 mm diameter", "Round rods in 3 metre lengths; cut pieces on request", "6061, 6082, 7075, 2014"],
+      Bars: ["10 mm to 150 mm", "Square, hex and flat bars; cut pieces on request", "6061, 6082, 7075"]
+    },
+    faq: [
+      { q: "Which aluminium grades does Bharat Metals supply in Chennai?", a: "Aluminium 1100, 3003, 5052, 5083, 6061-T6, 6063, 6082-T6, 7075-T6 and 2014 are supplied from Chennai market stock or against order." },
+      { q: "What is the difference between aluminium 6061 and 6082?", a: "Both are heat-treatable magnesium-silicon alloys used in T6 temper. 6082 is slightly stronger and is common for structural plate and bar. 6061 is the more widely available general-purpose grade and anodises better." },
+      { q: "What is the weight of a 4 x 8 ft aluminium sheet?", a: "A 1 mm thick 4 x 8 ft (1219 x 2438 mm) aluminium sheet weighs about 8.0 kg. Multiply by the thickness in mm for other thicknesses, for example about 24 kg for 3 mm." },
+      { q: "Which aluminium grade is best for machining?", a: "6061-T6 and 6082-T6 are the usual choices for machined parts. 7075-T6 and 2014-T6 are used where much higher strength is needed." }
+    ]
+  },
+  copper: {
+    name: "Copper",
+    titleGrades: "ETP, DHP, Oxygen-Free",
+    density: "8.94 g/cm3",
+    gradeHeaders: ["Grade", "UNS number", "Copper content", "What it is used for"],
+    grades: [
+      ["ETP copper (electrolytic tough pitch)", "C11000", "99.90% min", "Busbars, earthing strips, electrical conductors and switchgear parts"],
+      ["DHP copper (phosphorus deoxidised)", "C12200", "99.90% min", "Plumbing, air-conditioning and refrigeration tubes, parts that are brazed or welded"],
+      ["Oxygen-free copper (OF)", "C10200", "99.95% min", "Electronics, vacuum equipment and high-conductivity components"]
+    ],
+    guidance: [
+      "For electrical work such as busbars and earthing choose ETP copper, which has a conductivity of about 100% IACS. For tubes and anything that will be brazed or welded choose DHP copper. Oxygen-free copper is specified only for electronic and vacuum applications.",
+      "Copper is ordered by temper as well as grade: soft (annealed) for bending and forming, half-hard for general use and hard for busbars and machined parts."
+    ],
+    forms: {
+      Tubes: ["6 mm to 108 mm outside diameter", "Straight lengths and soft coils; 1/4 inch to 4 1/8 inch", "DHP (C12200)"],
+      Flats: ["12 x 3 mm to 200 x 12 mm", "Busbar flats in 3 to 4 metre lengths; cut pieces on request", "ETP (C11000)"],
+      Rods: ["6 mm to 150 mm diameter", "Round rods in 3 metre lengths; cut pieces on request", "ETP (C11000)"],
+      Bars: ["10 mm to 100 mm", "Square, hex and busbar sections; cut pieces on request", "ETP (C11000)"],
+      Plates: ["6 mm to 50 mm thick", "Standard plates and cut-to-size pieces; sheets from 0.5 mm", "ETP (C11000), DHP (C12200)"]
+    },
+    faq: [
+      { q: "Which copper grades does Bharat Metals supply in Chennai?", a: "ETP copper (C11000), DHP copper (C12200) and oxygen-free copper (C10200) are supplied from Chennai market stock or against order." },
+      { q: "Which copper is used for busbars?", a: "ETP copper, UNS C11000, is the standard grade for busbars and earthing strips because of its high electrical conductivity of about 100% IACS." },
+      { q: "What is the difference between ETP and DHP copper?", a: "ETP copper contains a small amount of oxygen and has the highest conductivity, so it is used for electrical work. DHP copper is deoxidised with phosphorus, so it can be brazed and welded and is used for tubes." },
+      { q: "What is the weight of copper?", a: "Copper has a density of about 8.94 g/cm3. A 1 mm thick sheet weighs about 8.94 kg per square metre." }
+    ]
+  },
+  brass: {
+    name: "Brass",
+    titleGrades: "IS 319, CZ121, 63/37, 70/30",
+    density: "8.4 to 8.5 g/cm3",
+    gradeHeaders: ["Grade", "UNS / BS number", "Composition", "What it is used for"],
+    grades: [
+      ["Free-cutting brass (IS 319)", "C36000 / CZ121", "About 58 to 61% copper, 2.5 to 3.7% lead, balance zinc", "Rods and hex bars for turned parts, fittings, valves and fasteners"],
+      ["63/37 common brass", "C27200 / CZ108", "About 63% copper, 37% zinc", "Sheets, strips and pipes for general fabrication and decorative work"],
+      ["70/30 cartridge brass", "C26000 / CZ106", "About 70% copper, 30% zinc", "Sheets and strips for deep drawing, radiator and hardware parts"],
+      ["Naval brass", "C46400 / CZ112", "About 60% copper, 39% zinc, 1% tin", "Marine hardware, shafts and condenser plates"]
+    ],
+    guidance: [
+      "For machined parts made on lathes and CNC machines choose free-cutting brass to IS 319 or CZ121. For bending, spinning and deep drawing choose 63/37 or 70/30 brass. For sea-water service choose naval brass.",
+      "Brass rods are supplied in round, hexagon and square sections, and hollow rods (bush pipes) are used for bushes and bearings."
+    ],
+    forms: {
+      Pipes: ["6 mm to 150 mm outside diameter", "Round pipes and tubes in 3 to 5 metre lengths", "63/37, 70/30"],
+      "Bush Pipes": ["20 mm to 200 mm outside diameter", "Hollow rods for bushes and bearings; cut pieces on request", "IS 319 / CZ121 free-cutting brass"],
+      Rods: ["3 mm to 150 mm diameter", "Round, hexagon and square rods; 3 metre lengths", "IS 319 / CZ121 free-cutting brass"],
+      Bars: ["6 mm to 100 mm", "Square, hexagon and flat bars; cut pieces on request", "IS 319 / CZ121, 63/37"],
+      Flats: ["12 x 3 mm to 100 x 25 mm", "3 metre lengths; cut pieces on request", "IS 319 / CZ121, 63/37"]
+    },
+    faq: [
+      { q: "Which brass grades does Bharat Metals supply in Chennai?", a: "Free-cutting brass to IS 319 / CZ121, 63/37 brass, 70/30 brass and naval brass are supplied from Chennai market stock or against order." },
+      { q: "Which brass rod is used for machining?", a: "Free-cutting brass to IS 319, equivalent to CZ121 and UNS C36000, is the standard rod for turned and CNC-machined parts because the lead content gives clean, fast machining." },
+      { q: "What is the difference between 63/37 and 70/30 brass?", a: "70/30 brass has more copper, so it is more ductile and better for deep drawing. 63/37 brass is the economical general-purpose sheet and strip grade." },
+      { q: "What is a brass bush pipe?", a: "A bush pipe is a hollow brass rod. It is machined into bushes, bearings and sleeves with less waste than starting from a solid rod." }
+    ]
+  }
+};
+const slugifyItem = (item) => item.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+Object.entries(nonFerrous).forEach(([material, metal]) => {
+  const gradeSection = {
+    title: `${metal.name} grades supplied by Bharat Metals`,
+    paragraphs: [`These are the ${metal.name.toLowerCase()} grades buyers in Chennai and Tamil Nadu ask for most often.`, againstOrderNote],
+    table: { headers: metal.gradeHeaders, rows: metal.grades }
+  };
+  const guidanceSection = { title: `Which ${metal.name.toLowerCase()} grade to choose`, paragraphs: metal.guidance };
+  moneyPageLeads[`${material}/`] = {
+    sections: [
+      gradeSection,
+      {
+        title: `${metal.name} forms and sizes`,
+        paragraphs: ["Commonly requested range. Availability for the exact grade, size and quantity is confirmed with the quotation."],
+        table: { headers: ["Form", "Commonly requested sizes", "Usual grades"], rows: Object.entries(metal.forms).map(([item, spec]) => [`${metal.name} ${item.toLowerCase()}`, spec[0], spec[2]]) }
+      },
+      guidanceSection
+    ],
+    faq: metal.faq
+  };
+  metaOverrides[`${material}/`] = {
+    title: `${metal.name} Suppliers in Chennai | ${metal.titleGrades}`,
+    description: `${metal.name} ${Object.keys(metal.forms).map((item) => item.toLowerCase()).join(", ")} in ${metal.titleGrades} supplied from Chennai by Bharat Metals. Grades, sizes and quick quote.`
+  };
+  Object.entries(metal.forms).forEach(([item, spec]) => {
+    const slug = `${material}-${slugifyItem(item)}/`;
+    moneyPageLeads[slug] = {
+      sections: [
+        {
+          title: `${metal.name} ${item.toLowerCase()}: sizes and grades`,
+          paragraphs: [`Bharat Metals supplies ${metal.name.toLowerCase()} ${item.toLowerCase()} from Chennai in the range below. ${againstOrderNote}`],
+          table: { headers: ["Parameter", "Details"], rows: [["Commonly requested sizes", spec[0]], ["Supply form", spec[1]], ["Usual grades", spec[2]], ["Density", metal.density], ["Documents", "Material Test Certificate on request"]] }
+        },
+        gradeSection,
+        guidanceSection
+      ],
+      faq: metal.faq.slice(0, 3)
+    };
+    metaOverrides[slug] = {
+      title: `${metal.name} ${item} Suppliers in Chennai | Bharat Metals`,
+      description: `${metal.name} ${item.toLowerCase()} in ${spec[2]} from Bharat Metals, Chennai. ${spec[0]}. Cut to size, MTC on request. Send size and quantity for a quote.`
+    };
+  });
+});
+
 module.exports = { growthDate, sourcingNote, compositionNote, richGrades, newForms, moneyPageLeads, alloyGrades, stainlessSpecialSummaries, metaOverrides, homeDescription };
