@@ -4,7 +4,7 @@
   "private": true,
   "description": "Static GitHub Pages website for Bharat Metals.",
   "scripts": {
-    "build": "node scripts/build-pages.js && node scripts/seo-chennai-competitor-patch.js && node scripts/apply-google-analytics.js && node scripts/apply-phase1-fixes.js",
+    "build": "node scripts/build-pages.js && node scripts/seo-chennai-competitor-patch.js && node scripts/apply-google-analytics.js && node scripts/apply-phase1-fixes.js && node scripts/apply-phase2-prices.js",
     "build:base": "node scripts/build-pages.js",
     "seo:chennai": "node scripts/seo-chennai-competitor-patch.js",
     "audit": "node scripts/audit-pages.js",

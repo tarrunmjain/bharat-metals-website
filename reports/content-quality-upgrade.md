@@ -4,13 +4,13 @@ Generated: 2026-07-03
 
 ## Summary
 
-- Pages audited: 583
+- Pages audited: 584
 - Pages below target word count: 9
 - Pages with popular enquiry search sections: 477
 - Pages missing required popular enquiry searches: 22
 - Pages with RFQ checklist: 560
-- Pages with CTA: 574
-- Pages with real images: 574
+- Pages with CTA: 575
+- Pages with real images: 575
 - Pages with any audit flag: 24
 
 ## Notes

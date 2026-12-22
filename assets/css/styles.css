@@ -1972,3 +1972,13 @@ p {
   .contact-hero .button-row { display: grid; grid-template-columns: 1fr; gap: 0.6rem; }
   .contact-hero .button-row .button { width: 100%; text-align: center; }
 }
+
+/* Phase 2: price tables and weight calculator */
+.price-stamp { padding: 10px 12px; border-left: 4px solid var(--red); background: rgba(238, 241, 244, 0.9); border-radius: var(--radius); }
+.price-guide .data-table { overflow-x: auto; margin: 14px 0; }
+.price-guide .data-table td:last-child { white-space: nowrap; font-weight: 700; }
+.calc-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; padding: 18px; margin-bottom: 18px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--white); box-shadow: var(--shadow-sm); }
+.calc-field { display: flex; flex-direction: column; gap: 6px; font-weight: 700; font-size: 0.92rem; }
+.calc-field[hidden] { display: none; }
+.calc-field input, .calc-field select { padding: 11px 12px; border: 1px solid var(--border); border-radius: var(--radius); font: inherit; font-weight: 400; background: var(--white); min-height: 44px; }
+.calc-result { grid-column: 1 / -1; margin: 0; padding: 14px; border-radius: var(--radius); background: rgba(238, 241, 244, 0.9); font-weight: 700; font-size: 1.05rem; }
