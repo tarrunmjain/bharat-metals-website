@@ -267,6 +267,19 @@ for (const city of ["ranipet", "tuticorin", "chittoor", "nellore", "erode"]) {
   touched.push(slug);
 }
 
+
+// ---- makes we deal in (Tarun, 23 Dec 2026) ----------------------------------
+for (const slug of ["stainless-steel-sheets-chennai", "jindal-stainless-steel-sheets-chennai", "about-us", "stainless-steel-suppliers-chennai"]) {
+  const f = fileOf(slug);
+  if (!fs.existsSync(f)) continue;
+  let h = read(f);
+  const body = `<h2>Makes we deal in</h2><p>Bharat Metals deals in stainless steel from leading Indian and overseas mills. Tell us the make you want with your enquiry and we will confirm what is available in your grade and size.</p>${table(["Origin", "Makes"], [["Indian", "Jindal, SAIL (Salem Steel Plant), BRG"], ["Imported", "Tsingshan, Columbus, Aperam, POSCO"]])}`;
+  h = h.replace(blockRe("makes-we-deal-in"), "");
+  h = afterHero(h, section("makes-we-deal-in", body));
+  write(f, h);
+  touched.push(slug);
+}
+
 // ---- css and sitemap -------------------------------------------------------
 const cssFile = path.join(root, "assets", "css", "styles.css");
 if (!read(cssFile).includes(".guide-byline")) fs.appendFileSync(cssFile, `
@@ -291,17 +304,17 @@ console.log("Phase 3 content applied to " + touched.length + " pages.");
 // Bharat Metals deals in Jindal stainless steel sheets, imported sheets and other makes.
 // No "authorised dealer" claim is made, and the defensive disclaimers are removed.
 (function brandWording() {
-  const LINE = " Bharat Metals deals in Jindal stainless steel, imported material and other reputed makes; mention the make you want with your enquiry.";
+  const LINE = " Bharat Metals deals in Indian makes such as Jindal, SAIL (Salem) and BRG, and imported makes such as Tsingshan, Columbus, Aperam and POSCO; mention the make you want with your enquiry.";
   const MAP = [
     [" The page records buyer make preference language and the required safety note.", ""],
     [" This page does not imply authorized dealership unless specifically stated.", ""],
     [" For Jindal make or other reputed mill material, buyers can mention make preference clearly; Bharat Metals treats it as a supply preference and does not make a brand dealership claim.", LINE],
-    [" If a make preference such as Jindal make pipes is important, buyers can mention it clearly as a preference without treating it as a brand dealership claim.", " Bharat Metals deals in Jindal make and other reputed makes of stainless steel; mention the make you want with your enquiry."],
-    ["Buyers can mention a make preference such as Jindal make pipes as a requirement preference, while keeping it as a buyer preference only.", "Yes. Bharat Metals deals in Jindal make and other reputed makes of stainless steel; mention the make you want with your enquiry."],
+    [" If a make preference such as Jindal make pipes is important, buyers can mention it clearly as a preference without treating it as a brand dealership claim.", " Bharat Metals deals in Jindal make and other reputed Indian and imported makes of stainless steel; mention the make you want with your enquiry."],
+    ["Buyers can mention a make preference such as Jindal make pipes as a requirement preference, while keeping it as a buyer preference only.", "Yes. Bharat Metals deals in Jindal make and other reputed Indian and imported makes of stainless steel; mention the make you want with your enquiry."],
     [" Jindal make can be stated as a buyer preference, but availability is confirmed against the exact RFQ and is not presented as an automatic authorised-dealership claim.", LINE],
     [" It does not claim manufacturer status, special brand-dealership status or unsupported approvals.", ""],
-    [" If the buyer has a make preference such as Jindal make pipes, it can be mentioned as a preference without implying special dealership status.", " Bharat Metals deals in Jindal make and other reputed makes of stainless steel; mention the make you want with your enquiry."],
-    [" Bharat Metals reviews Jindal make preference by grade, size, finish, quantity, certificate need and availability.", " Bharat Metals deals in Jindal stainless steel sheets, imported sheets and other reputed makes. Send the grade, size, finish, quantity and certificate need for a quotation."],
+    [" If the buyer has a make preference such as Jindal make pipes, it can be mentioned as a preference without implying special dealership status.", " Bharat Metals deals in Jindal make and other reputed Indian and imported makes of stainless steel; mention the make you want with your enquiry."],
+    [" Bharat Metals reviews Jindal make preference by grade, size, finish, quantity, certificate need and availability.", " Bharat Metals deals in Jindal stainless steel sheets, other Indian makes such as SAIL (Salem) and BRG, and imported sheets from Tsingshan, Columbus, Aperam and POSCO. Send the grade, size, finish, quantity and certificate need for a quotation."],
     [" Bharat Metals uses dealer, stockist, supplier and wholesaler language and does not claim manufacturer status.", " Bharat Metals is a stainless steel dealer, stockist, supplier and wholesaler in Chennai."],
   ];
   const skip = new Set([".git", ".github", "assets", "qa", "reports", "src", "scripts", "node_modules"]);
