@@ -280,6 +280,39 @@ for (const slug of ["stainless-steel-sheets-chennai", "jindal-stainless-steel-sh
   touched.push(slug);
 }
 
+
+// ---- business details and GSTIN (given by Tarun, 23 Dec 2026) ---------------
+(function businessDetails() {
+  const GSTIN = "33AACPJ2237Q1ZN";
+  const body = `<h2>Business details</h2>${table(["", ""], [["Legal name", "BHARAT METALS"], ["GSTIN", GSTIN], ["Established", "1986"], ["Address", "No. 19 (10), Shop No. G1 &amp; S10, Majfa Towers, Mookernallamuthu Street, George Town, Chennai 600001"], ["Hours", "10 AM to 6 PM, Monday to Saturday"]])}<p>You can verify the GSTIN on the government GST portal before placing an order.</p>`;
+  for (const slug of ["about-us", "contact-us"]) {
+    const f = fileOf(slug);
+    if (!fs.existsSync(f)) continue;
+    let h = read(f).replace(blockRe("business-details"), "");
+    h = afterHero(h, section("business-details", body));
+    write(f, h);
+    touched.push(slug);
+  }
+  // Homepage: before the footer.
+  const home = path.join(root, "index.html");
+  let hh = read(home).replace(blockRe("business-details"), "");
+  hh = hh.replace("</main>", "  " + section("business-details", body) + "\n    </main>");
+  write(home, hh);
+  // Schema: legal name and tax ID on the Organization entry, every page.
+  const skip = new Set([".git", ".github", "assets", "qa", "reports", "src", "scripts", "node_modules"]);
+  const anchor = `"@id": "${SITE}/#organization",\n      "name": "Bharat Metals",`;
+  (function walk(dir) {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (e.isDirectory()) { if (!skip.has(e.name)) walk(path.join(dir, e.name)); continue; }
+      if (e.name !== "index.html") continue;
+      const f = path.join(dir, e.name);
+      const h = read(f);
+      if (h.includes('"taxID"') || !h.includes(anchor)) continue;
+      write(f, h.replace(anchor, anchor + `\n      "legalName": "BHARAT METALS",\n      "taxID": "${GSTIN}",`));
+    }
+  })(root);
+})();
+
 // ---- css and sitemap -------------------------------------------------------
 const cssFile = path.join(root, "assets", "css", "styles.css");
 if (!read(cssFile).includes(".guide-byline")) fs.appendFileSync(cssFile, `
