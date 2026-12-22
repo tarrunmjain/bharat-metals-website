@@ -1963,3 +1963,12 @@ p {
     font-size: 0.8rem;
   }
 }
+
+/* Contact page: show call, WhatsApp and address first on phones */
+.contact-hero .hero-lead { font-size: 1.05rem; margin: 0.5rem 0 1rem; }
+@media (max-width: 760px) {
+  .contact-hero { padding-top: 1.25rem; padding-bottom: 1.25rem; }
+  .contact-hero .page-hero-media { display: none; }
+  .contact-hero .button-row { display: grid; grid-template-columns: 1fr; gap: 0.6rem; }
+  .contact-hero .button-row .button { width: 100%; text-align: center; }
+}
