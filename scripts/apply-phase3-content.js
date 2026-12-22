@@ -314,7 +314,7 @@ console.log("Phase 3 content applied to " + touched.length + " pages.");
       const before = read(f);
       let h = before;
       for (const [a, b] of MAP) h = h.split(a).join(b);
-      h = h.replace(/Bharat Metals reviews ([A-Za-z0-9 ]+?) enquiries where buyers mention Jindal make stainless steel preference for/g, "Bharat Metals deals in Jindal make stainless steel $1, along with imported and other reputed makes, for");
+      h = h.replace(/Bharat Metals reviews ([A-Za-z0-9 ]+?) enquiries where buyers mention Jindal make stainless steel preference for/g, (m, what) => "Bharat Metals deals in Jindal make " + (what === "stainless steel" ? "stainless steel" : /^ss /.test(what) ? what.replace(/^ss /, "SS ") : "stainless steel " + what) + ", along with imported and other reputed makes, for");
       if (h !== before) { write(f, h); n++; }
     }
   })(root);
