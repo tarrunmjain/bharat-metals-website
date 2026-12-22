@@ -1982,3 +1982,11 @@ p {
 .calc-field[hidden] { display: none; }
 .calc-field input, .calc-field select { padding: 11px 12px; border: 1px solid var(--border); border-radius: var(--radius); font: inherit; font-weight: 400; background: var(--white); min-height: 44px; }
 .calc-result { grid-column: 1 / -1; margin: 0; padding: 14px; border-radius: var(--radius); background: rgba(238, 241, 244, 0.9); font-weight: 700; font-size: 1.05rem; }
+
+/* Phase 3: guide answers and quote form */
+.answer-block .data-table { overflow-x: auto; margin: 14px 0; }
+.guide-byline { font-size: 0.9rem; color: var(--graphite); border-top: 1px solid var(--border); padding-top: 12px; margin-top: 18px; }
+.quote-form .quote-check { justify-content: center; }
+.quote-form .quote-check input { min-height: 0; width: 18px; height: 18px; margin-right: 8px; vertical-align: middle; }
+.quote-form .quote-send { grid-column: 1 / -1; margin: 0; }
+.quote-form .quote-send .button { cursor: pointer; border: 0; font: inherit; font-weight: 800; }

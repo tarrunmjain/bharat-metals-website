@@ -5,7 +5,7 @@ Generated: 2026-07-03
 ## Inventory
 
 - Total HTML pages: 584
-- Total pages in sitemap: 575
+- Total pages in sitemap: 525
 - Grade pages: 24
 - City pages: 126
 - Industry pages: 26
@@ -25,7 +25,7 @@ Generated: 2026-07-03
    Industry pages are under /industries/{industry-slug}/. The homepage links the first 15 visible industry cards, /industries-we-serve/ links all 25, and /site-map/ groups all of them.
 4. Where are the product form pages?
    Product form pages are under /stainless-steel-pipes/, /stainless-steel-tubes/, /stainless-steel-sheets/, /stainless-steel-plates/, /stainless-steel-coils/, /stainless-steel-rods/, /stainless-steel-bars/, /stainless-steel-angles/, /stainless-steel-flats/, /stainless-steel-channels/, /stainless-steel-flanges/, /stainless-steel-fittings/, /stainless-steel-circles/, /stainless-steel-fasteners/, /stainless-steel-wire-mesh/ and /stainless-steel-perforated-sheets/. They are linked from homepage cards, header dropdown, /products/, /stainless-steel/, footer and /site-map/.
-5. Which pages exist but are not discoverable? 9 page(s) were not reachable within 3 clicks; see CSV.
+5. Which pages exist but are not discoverable? 59 page(s) were not reachable within 3 clicks; see CSV.
 6. Which expected pages are missing? No requested city, grade or product pages are missing. The requested example /industries/hotel-commercial-kitchen-equipment/ maps to the existing /industries/commercial-kitchen-equipment/. Sri Lanka and Maldives use the conservative existing pages /stainless-steel-suppliers-sri-lanka/ and /stainless-steel-suppliers-maldives/ rather than exporter aliases.
 
 ## Discoverability
@@ -36,7 +36,7 @@ Generated: 2026-07-03
 - Homepage city chips linked: yes
 - Homepage industry cards linked: yes
 - Human sitemap created: yes
-- Non-core pages without parent-hub link: 31
+- Non-core pages without parent-hub link: 71
 
 ## Content And Image
 
@@ -46,12 +46,12 @@ Generated: 2026-07-03
 - City pages strengthened with profile, products, grades, RFQ, nearby cities and FAQs: yes
 - Industry pages strengthened with product relevance, grades, city links, RFQ and FAQs: yes
 - Product and grade pages strengthened with forms, grade tables/links, city links, RFQ and FAQs: yes
-- Image status counts: real image 575, missing image 9
+- Image status counts: real image 525, missing image 59
 
 ## Technical Summary
 
-- Broken internal links counted in audit: 9
-- Pages in sitemap: 575
+- Broken internal links counted in audit: 59
+- Pages in sitemap: 525
 - CNAME present: yes
 - .nojekyll present: yes
 - GoDaddy/DNS/domain records changed: no

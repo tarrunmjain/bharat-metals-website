@@ -2,14 +2,64 @@
 
 Generated: 2026-07-03
 
-Pages with non-final image status: 9
+Pages with non-final image status: 59
 
 - /contacts-us/: missing image
 - /industries/hotel-commercial-kitchen-equipment/: missing image
+- /ss-202-suppliers-chennai/: missing image
+- /ss-202-suppliers-pondicherry/: missing image
+- /ss-202-suppliers-salem/: missing image
+- /ss-202-suppliers-trichy/: missing image
+- /ss-304-pipes-oragadam/: missing image
+- /ss-304-pipes-sricity/: missing image
+- /ss-304-sheets-coimbatore/: missing image
+- /ss-304-sheets-renigunta/: missing image
+- /ss-304-suppliers-chennai/: missing image
+- /ss-304-suppliers-coimbatore/: missing image
+- /ss-304-suppliers-oragadam/: missing image
+- /ss-304-suppliers-salem/: missing image
+- /ss-316-pipes-pondicherry/: missing image
+- /ss-316-pipes-sriperumbudur/: missing image
+- /ss-316-pipes-tada/: missing image
+- /ss-316-pipes-tirupati/: missing image
+- /ss-316-suppliers-chennai/: missing image
+- /ss-316-suppliers-madurai/: missing image
+- /ss-316-suppliers-oragadam/: missing image
+- /stainless-steel-bars-coimbatore/: missing image
+- /stainless-steel-bars-hosur/: missing image
+- /stainless-steel-bars-salem/: missing image
+- /stainless-steel-bars-tada/: missing image
+- /stainless-steel-bars-trichy/: missing image
 - /stainless-steel-dealers-george-town-chennai/: missing image
+- /stainless-steel-pipes-coimbatore/: missing image
+- /stainless-steel-pipes-hosur/: missing image
+- /stainless-steel-pipes-pondicherry/: missing image
+- /stainless-steel-pipes-sricity/: missing image
+- /stainless-steel-pipes-tirupati/: missing image
+- /stainless-steel-pipes-tiruppur/: missing image
+- /stainless-steel-plates-chennai/: missing image
+- /stainless-steel-plates-hosur/: missing image
+- /stainless-steel-plates-madurai/: missing image
+- /stainless-steel-plates-salem/: missing image
+- /stainless-steel-plates-sricity/: missing image
+- /stainless-steel-plates-tada/: missing image
+- /stainless-steel-plates-tiruppur/: missing image
+- /stainless-steel-rods-coimbatore/: missing image
+- /stainless-steel-rods-madurai/: missing image
+- /stainless-steel-rods-sricity/: missing image
+- /stainless-steel-rods-tada/: missing image
+- /stainless-steel-rods-tiruppur/: missing image
+- /stainless-steel-sheets-coimbatore/: missing image
+- /stainless-steel-sheets-salem/: missing image
+- /stainless-steel-sheets-sricity/: missing image
+- /stainless-steel-sheets-tada/: missing image
+- /stainless-steel-sheets-tirupati/: missing image
+- /stainless-steel-sheets-tiruppur/: missing image
 - /stainless-steel-suppliers-ambattur-industrial-estate/: missing image
 - /stainless-steel-suppliers-cuddalore-pondicherry-belt/: missing image
 - /stainless-steel-suppliers-guindy-industrial-estate/: missing image
+- /stainless-steel-suppliers-male/: missing image
 - /stainless-steel-suppliers-mookernallamuthu-street/: missing image
 - /stainless-steel-suppliers-puducherry/: missing image
 - /stainless-steel-suppliers-thiruvananthapuram/: missing image
+- /stainless-steel-suppliers-udumalaipettai/: missing image

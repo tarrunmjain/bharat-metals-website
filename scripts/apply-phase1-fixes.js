@@ -46,6 +46,12 @@ const DUP = {
   "industries/hotel-commercial-kitchen-equipment": "industries/commercial-kitchen-equipment",
   "stainless-steel-suppliers-mookernallamuthu-street": "stainless-steel-suppliers-mookernallamuthu-street-chennai",
 };
+// Later merge batches live in scripts/merges.json
+const mergesFile = path.join(__dirname, "merges.json");
+if (fs.existsSync(mergesFile)) {
+  const m = JSON.parse(fs.readFileSync(mergesFile, "utf8"));
+  for (const k of Object.keys(m)) if (k !== "_help") Object.assign(DUP, m[k]);
+}
 for (const [o, n] of Object.entries(DUP)) {
   if (!fs.existsSync(path.join(root, n, "index.html"))) throw new Error("Kept page missing: " + n);
 }
