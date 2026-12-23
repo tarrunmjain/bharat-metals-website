@@ -313,6 +313,25 @@ for (const slug of ["stainless-steel-sheets-chennai", "jindal-stainless-steel-sh
   })(root);
 })();
 
+
+// ---- About page: six even product cards (Tarun, 23 Dec 2026) -----------------
+(function aboutProductCards() {
+  const f = fileOf("about-us");
+  let h = read(f);
+  const card = (href, title, text) => `<a class="page-card anchor-card" href="../${href}/"><h3>${title}</h3><p>${text}</p></a>`;
+  const cards = [
+    card("stainless-steel-pipes", "Pipes and Tubes", "Welded and seamless pipes, polished pipes and square or rectangular tubes for utility lines, railings, equipment fabrication, food processing and pharma work. Mention welded or seamless, size, schedule or thickness, finish, grade and quantity."),
+    card("stainless-steel-sheets", "Sheets, Plates and Coils", "Sheets, plates and coils for commercial kitchen work, panels, cladding, base plates, machine parts and general fabrication. Mention thickness, sheet or plate size, finish, PVC coating need, cutting, grade and quantity."),
+    card("stainless-steel-rods", "Rods and Bars", "Round rods, bright bars, square and hex bars for machining, shafts, fasteners and machine shop work. Mention diameter or section, bright or black finish, length, grade and quantity."),
+    card("stainless-steel-flats", "Flats, Angles and Channels", "Flats, angles and channels for frames, supports, bracing and structural fabrication. Mention width, thickness, leg or channel size, length, grade and quantity."),
+    card("stainless-steel-wire-mesh", "Wire Mesh and Perforated Sheets", "Wire mesh and perforated sheets for filters, guards, screens and panels. Mention mesh opening, wire diameter, hole pattern, pitch, sheet size, grade and quantity."),
+    card("stainless-steel-flanges", "Fasteners, Flanges and Fittings", "Bolts, nuts, flanges, elbows, tees and reducers for piping and site installation. Mention type, size, class or schedule, grade, quantity and certificate need."),
+  ].join("");
+  const re = /(<h2>Products supplied for fabrication, industry and trade<\/h2>[\s\S]*?<div class="page-card-grid">)[\s\S]*?(<\/div><\/div><\/section>)/;
+  if (!re.test(h)) throw new Error("About product cards not found");
+  h = h.replace(re, (m, a, b) => a + cards + b);
+  write(f, h);
+})();
 // ---- css and sitemap -------------------------------------------------------
 const cssFile = path.join(root, "assets", "css", "styles.css");
 if (!read(cssFile).includes(".guide-byline")) fs.appendFileSync(cssFile, `
