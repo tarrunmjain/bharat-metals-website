@@ -340,7 +340,10 @@ for (const slug of ["request-quote", "stainless-steel-suppliers-chennai", "locat
   let h = read(f);
   const body = `<h2>Order size and delivery</h2>${table(["", ""], [["Minimum order", "No minimum. We supply small quantities, bulk orders and project orders."], ["Availability", "Most common SS 304 and SS 316 items are usually available from ready stock."], ["If an item is not in stock", "We can usually arrange it in 3 to 4 working days."], ["Delivery", "Within Chennai, and by transport to other cities in Tamil Nadu and nearby states."]])}<p>Stock changes daily, so please confirm availability and the dispatch date for your size and quantity when you ask for a quote.</p>`;
   h = h.replace(blockRe("order-delivery"), "");
-  h = afterHero(h, section("order-delivery", body));
+  const formEnd = h.indexOf("</section>", h.indexOf('id="quote-form-section"'));
+  h = slug === "request-quote" && formEnd > 0
+    ? h.slice(0, formEnd + 10) + "\n      " + section("order-delivery", body) + h.slice(formEnd + 10)
+    : afterHero(h, section("order-delivery", body));
   write(f, h);
   touched.push(slug);
 }
