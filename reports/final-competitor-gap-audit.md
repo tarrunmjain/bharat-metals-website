@@ -25,7 +25,8 @@
 
 ## Safety checks
 
-- Claim issues found: 2
+- Claim issues found: 3
+- /: restricted business detail issue
 - hastelloy-c276/: restricted business detail issue
 - hastelloy-c22/: restricted business detail issue
 

@@ -284,7 +284,7 @@ for (const slug of ["stainless-steel-sheets-chennai", "jindal-stainless-steel-sh
 // ---- business details and GSTIN (given by Tarun, 23 Dec 2026) ---------------
 (function businessDetails() {
   const GSTIN = "33AACPJ2237Q1ZN";
-  const body = `<h2>Business details</h2>${table(["", ""], [["Legal name", "BHARAT METALS"], ["GSTIN", GSTIN], ["Established", "1986"], ["Address", "No. 19 (10), Shop No. G1 &amp; S10, Majfa Towers, Mookernallamuthu Street, George Town, Chennai 600001"], ["Hours", "10 AM to 6 PM, Monday to Saturday"]])}<p>You can verify the GSTIN on the government GST portal before placing an order.</p>`;
+  const body = `<h2>Business details</h2>${table(["", ""], [["Legal name", "BHARAT METALS"], ["Contact person", "Tarun Jain"], ["Phone and WhatsApp", "+91 99412 33888"], ["GSTIN", GSTIN], ["Established", "1986"], ["Address", "No. 19 (10), Shop No. G1 &amp; S10, Majfa Towers, Mookernallamuthu Street, George Town, Chennai 600001"], ["Hours", "10 AM to 6 PM, Monday to Saturday"]])}<p>You can verify the GSTIN on the government GST portal before placing an order.</p>`;
   for (const slug of ["about-us", "contact-us"]) {
     const f = fileOf(slug);
     if (!fs.existsSync(f)) continue;
