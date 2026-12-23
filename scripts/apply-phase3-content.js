@@ -332,12 +332,13 @@ if (!read(cssFile).includes(".guide-byline")) fs.appendFileSync(cssFile, `
   const n = h.split('class="container text-flow"').join('class="container text-flow home-wide"');
   if (n !== h) write(home, n);
   if (!read(cssFile).includes(".home-wide")) fs.appendFileSync(cssFile, `
-/* Homepage text sections: same left edge and heading style as the other homepage sections */
+/* All text sections run the full container width, edge to edge with the header and hero.
+   Homepage text sections: same left edge and heading style as the other homepage sections */
+.container.text-flow { max-width: none; }
+.text-flow h2:not(:first-child) { margin-top: 30px; }
 .text-flow.home-wide { max-width: none; }
-.text-flow.home-wide > h2 { max-width: 790px; margin: 0 0 12px; font-size: 2.2rem; line-height: 1.08; font-weight: 900; }
-.text-flow.home-wide > p { max-width: 790px; }
+.text-flow.home-wide > h2 { margin: 0 0 12px; font-size: 2.2rem; line-height: 1.08; font-weight: 900; }
 .text-flow.home-wide > p.eyebrow { color: var(--red-deep); }
-.text-flow.home-wide > .data-table { max-width: 920px; }
 .text-flow.home-wide > .local-trust-mini, .text-flow.home-wide > .link-chip-grid { margin-top: 18px; margin-bottom: 18px; }
 @media (max-width: 760px) { .text-flow.home-wide > h2 { font-size: 1.7rem; } }
 `);
