@@ -379,7 +379,7 @@ for (const slug of ["stainless-steel-sheets-chennai", "jindal-stainless-steel-sh
 (function sisterConcern() {
   const f = fileOf("about-us");
   let h = read(f).replace(blockRe("sister-concern"), "");
-  const body = `<h2>Our sister concern in Mumbai</h2><p><a href="https://www.rubinoxmetal.com/">Rubinox Metal and Alloys</a>, Kalbadevi, Mumbai, is our sister concern, founded by Tarun Jain.</p>`;
+  const body = `<h2>Our sister concern in Mumbai</h2><p><a href="https://rubinoxmetal.com/" style="color:var(--red);text-decoration:underline">Rubinox Metal and Alloys</a>, Kalbadevi, Mumbai, is our sister concern, founded by Tarun Jain.</p>`;
   h = h.replace("</main>", "  " + section("sister-concern", body) + "\n    </main>");
   write(f, h);
 })();
