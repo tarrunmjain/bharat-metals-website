@@ -1,8 +1,8 @@
 {
   "_help": "Indicative rates shown on the website, in Rs per kg. To refresh: change the numbers, asOf, asOfLabel and published (the day you publish), then run npm run build.",
-  "asOf": "2026-12-19",
-  "asOfLabel": "19 December 2026",
-  "published": "2026-12-22",
+  "asOf": "2026-12-29",
+  "asOfLabel": "29 December 2026",
+  "published": "2026-12-29",
   "rows": {
     "s304_2b": ["SS 304 sheet or coil, 2B finish", "240 to 250"],
     "s304_matte": ["SS 304 sheet or coil, matte finish", "250 to 260"],
