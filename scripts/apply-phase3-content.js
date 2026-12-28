@@ -333,6 +333,48 @@ for (const slug of ["stainless-steel-sheets-chennai", "jindal-stainless-steel-sh
   write(f, h);
 })();
 
+// ---- four main Chennai pages: answer and dated rates first (Tarun, 29 Dec 2026) --
+(function mainPages() {
+  const pages = {
+    "stainless-steel-suppliers-chennai": {
+      h: "Stainless steel rates and supply in Chennai",
+      a: "Bharat Metals, in Parrys, has supplied stainless steel in Chennai since 1986: sheets, plates, coils, pipes, bars, angles, flats, channels, flanges and fittings, with no minimum order.",
+      rows: ["s304_2b", "s316_2b", "s202_2b", "p304_welded", "p304_seamless", "r304", "a304"],
+      more: ["stainless-steel-sheet-price-chennai", "sheet prices"],
+    },
+    "stainless-steel-sheets-chennai": {
+      h: "Stainless steel sheet rates in Chennai",
+      a: "Bharat Metals supplies SS 304, 316, 202 and 430 sheets from Parrys, Chennai, in 2B, matte, mirror and BA finishes, including Jindal make.",
+      rows: ["s304_2b", "s304_matte", "s304_mirror", "s304_jindal", "s316_2b", "s202_2b", "s430"],
+      more: ["stainless-steel-sheet-price-chennai", "all sheet prices"],
+    },
+    "stainless-steel-pipes-chennai": {
+      h: "Stainless steel pipe rates in Chennai",
+      a: "Bharat Metals supplies SS 304 welded pipes from 1/2 inch to 20 inch in Schedule 5, 10 and 40, and SS 304 seamless pipes from 1/2 inch to 12 inch, from Parrys, Chennai.",
+      rows: ["p304_welded", "p304_seamless", "p304_polished", "p304_sq_pol", "p304_sq_unpol", "p316_welded", "p202"],
+      more: ["stainless-steel-pipe-price-chennai", "all pipe prices"],
+    },
+    "ss-304-sheets-chennai": {
+      h: "SS 304 sheet rates in Chennai",
+      a: "Bharat Metals supplies SS 304 sheets from Parrys, Chennai, in 0.3 mm to 6 mm thickness with 2B, matte, mirror and BA finishes, and thicker hot rolled plate.",
+      rows: ["s304_2b", "s304_matte", "s304_mirror", "s304_jindal", "s304_hr"],
+      more: ["ss-304-sheet-price-chennai", "the SS 304 sheet price page"],
+    },
+  };
+  for (const [slug, c] of Object.entries(pages)) {
+    const f = fileOf(slug);
+    if (!fs.existsSync(f)) continue;
+    let h = read(f).replace(blockRe("chennai-rates"), "");
+    h = h.replace(/\s*<section class="section-pad compact-section popular-searches[\s\S]*?<\/section>/g, "");
+    h = h.replace(/\s*<section class="section-pad compact-section"><div class="container[^"]*">(?:(?!<\/section>)[\s\S])*?<h2[^>]*>Quick answer<\/h2>[\s\S]*?<\/section>/, "");
+    h = h.replace(/Buyer terms to include/g, "What to mention in your enquiry").replace(/enquiries for Chennai from Chennai/g, "enquiries in Chennai");
+    const body = `<h2>${c.h}</h2><p>${c.a}</p><p><strong>Rates as on ${rates.asOfLabel}.</strong> Indicative ranges per kg, plus GST. Ask for today's rate before you order.</p>${table(["Material", "Rate per kg (Rs)"], c.rows.map((k) => rates.rows[k]))}<p>See <a href="../${c.more[0]}/">${c.more[1]}</a>, work out quantity with the <a href="../stainless-steel-weight-calculator/">weight calculator</a>, or <a href="../request-quote/">request a quote</a>.</p>`;
+    h = afterHero(h, section("chennai-rates", body));
+    write(f, h);
+    touched.push(slug);
+  }
+})();
+
 // ---- sister concern link (Tarun, 29 Dec 2026) -------------------------------
 (function sisterConcern() {
   const f = fileOf("about-us");
@@ -343,7 +385,7 @@ for (const slug of ["stainless-steel-sheets-chennai", "jindal-stainless-steel-sh
 })();
 
 // ---- order size and delivery (Tarun, 23 Dec 2026) ----------------------------
-for (const slug of ["request-quote", "stainless-steel-suppliers-chennai", "locations-we-serve", "contact-us"]) {
+for (const slug of ["request-quote", "stainless-steel-suppliers-chennai", "locations-we-serve", "contact-us", "stainless-steel-sheets-chennai", "stainless-steel-pipes-chennai", "ss-304-sheets-chennai"]) {
   const f = fileOf(slug);
   if (!fs.existsSync(f)) continue;
   let h = read(f);
