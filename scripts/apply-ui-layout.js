@@ -53,6 +53,14 @@ const css = `
 /* Wide tables scroll inside their box on phones */
 .data-table { overflow-x: auto; }
 
+/* Industry cards on phones: photo on the left, heading and text on the right */
+@media (max-width: 680px) {
+  .industry-grid .industry-card { display: grid; grid-template-columns: 124px minmax(0, 1fr); grid-template-rows: 1fr auto auto 1fr; min-height: 116px; }
+  .industry-grid .industry-card img { grid-column: 1; grid-row: 1 / -1; width: 124px; height: 100%; min-height: 116px; aspect-ratio: auto; }
+  .industry-grid .industry-card h3 { grid-column: 2; grid-row: 2; margin: 12px 14px 4px; }
+  .industry-grid .industry-card p { grid-column: 2; grid-row: 3; margin: 0 14px 12px; }
+}
+
 /* Same white rounded box for every listing icon */
 .top-icon.icon-google, .top-icon.icon-indiamart { width: 24px; min-width: 24px; height: 24px; border-radius: 6px; background: #fff; filter: none; }
 .top-icon.icon-google img, .top-icon.icon-indiamart img { width: 20px; height: 20px; max-width: 20px; max-height: 20px; }
