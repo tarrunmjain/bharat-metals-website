@@ -2045,3 +2045,12 @@ p {
 @media (max-width: 860px) { .wcalc { grid-template-columns: 1fr; } .wout { position: static; } }
 @media (max-width: 620px) { .wsearch input { min-width: 0; width: 100%; } .wchart th, .wchart td { padding: 7px 8px; } }
 @media (min-width: 981px) and (max-width: 1320px) { .site-nav .nav-link { padding-left: 7px; padding-right: 7px; font-size: 0.74rem; } }
+
+/* Listing links */
+.listing-mark { display: inline-flex; align-items: center; justify-content: center; width: 24px; min-width: 24px; height: 24px; border-radius: 6px; font-size: 0.72rem; font-weight: 800; font-style: normal; line-height: 1; color: #fff; }
+.top-icon.listing-mark:hover, .top-icon.listing-mark:focus-visible { color: #fff; }
+.listing-justdial { background: #0a7cc9; }
+.listing-exportersindia { background: #c8551b; }
+.listing-bing { background: #0b7a75; }
+.footer-utility-links { flex-wrap: wrap; }
+@media (max-width: 640px) { .top-icons { gap: 10px; flex-wrap: wrap; } }
