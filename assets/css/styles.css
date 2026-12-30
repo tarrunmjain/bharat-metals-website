@@ -2000,3 +2000,48 @@ p {
 .text-flow.home-wide > p.eyebrow { color: var(--red-deep); }
 .text-flow.home-wide > .local-trust-mini, .text-flow.home-wide > .link-chip-grid { margin-top: 18px; margin-bottom: 18px; }
 @media (max-width: 760px) { .text-flow.home-wide > h2 { font-size: 1.7rem; } }
+
+/* Weight charts */
+.wblock { margin: 26px 0; }
+.wchart { max-height: 70vh; overflow: auto; border: 1px solid var(--border); border-radius: var(--radius); background: var(--white); }
+.wchart table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 0.9rem; }
+.wchart th, .wchart td { padding: 8px 10px; border-bottom: 1px solid var(--border); border-right: 1px solid var(--border); text-align: center; white-space: nowrap; }
+.wchart thead th { position: sticky; top: 0; z-index: 2; background: #1f2430; color: #fff; }
+.wchart tbody th { position: sticky; left: 0; z-index: 1; background: #f1f3f6; text-align: left; }
+.wchart thead th:first-child { left: 0; z-index: 3; }
+.wchart tbody th a { color: var(--red-deep); text-decoration: underline; }
+.wchart tbody tr:nth-child(even) td { background: #fafbfc; }
+.wsearch { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 8px 0; font-weight: 700; font-size: 0.9rem; }
+.wsearch input { padding: 9px 12px; border: 1px solid var(--border); border-radius: var(--radius); font: inherit; min-width: 240px; }
+.wnote { font-size: 0.86rem; margin-top: 8px; }
+.wdraw { display: flex; flex-wrap: wrap; gap: 14px; margin: 0 0 12px; }
+.wdraw svg { width: 220px; max-width: 100%; height: auto; }
+.wgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; margin: 18px 0; }
+.wgrid figure { margin: 0; padding: 12px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--white); text-align: center; }
+.wgrid svg { width: 100%; height: auto; max-height: 170px; }
+.wgrid figcaption { font-size: 0.85rem; margin-top: 6px; }
+.wgrid figcaption b { display: block; font-size: 0.95rem; }
+.whub { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+.whub a { display: block; padding: 14px 16px; border: 1px solid var(--border); border-left: 4px solid var(--red); border-radius: var(--radius); background: var(--white); font-weight: 700; }
+.wcalc { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+.wcalc fieldset { border: 1px solid var(--border); border-radius: var(--radius); background: var(--white); padding: 16px; margin: 0 0 14px; }
+.wcalc legend { font-weight: 800; padding: 0 6px; }
+.wpick { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; }
+.wpick label { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 10px 6px; border: 2px solid var(--border); border-radius: var(--radius); cursor: pointer; font-size: 0.82rem; font-weight: 700; text-align: center; }
+.wpick input { position: absolute; opacity: 0; width: 1px; }
+.wpick label:has(input:checked) { border-color: var(--red); background: #fdf0f1; }
+.wpick label:has(input:focus-visible) { outline: 3px solid var(--red-deep); }
+.wpick svg { width: 56px; height: 40px; }
+.wpick svg text, .wpick svg .dim { display: none; }
+.wfields { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 12px; }
+.wout { position: sticky; top: 90px; padding: 20px; border-radius: var(--radius); background: #1f2430; color: #fff; }
+.wout h2 { color: #fff; font-size: 1.1rem; margin-top: 0; }
+.wout dl { display: grid; grid-template-columns: 1fr auto; gap: 8px 12px; margin: 0 0 14px; }
+.wout dt { opacity: 0.8; }
+.wout dd { margin: 0; font-weight: 800; text-align: right; }
+.wout .wbig { font-size: 2rem; font-weight: 800; margin: 0 0 10px; }
+.wout .wfig { background: #fff; color: #1f2430; border-radius: var(--radius); padding: 8px; margin-bottom: 12px; }
+.wout .wfig svg { width: 100%; max-height: 130px; }
+@media (max-width: 860px) { .wcalc { grid-template-columns: 1fr; } .wout { position: static; } }
+@media (max-width: 620px) { .wsearch input { min-width: 0; width: 100%; } .wchart th, .wchart td { padding: 7px 8px; } }
+@media (min-width: 981px) and (max-width: 1320px) { .site-nav .nav-link { padding-left: 7px; padding-right: 7px; font-size: 0.74rem; } }
