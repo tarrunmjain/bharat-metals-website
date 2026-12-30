@@ -4,14 +4,14 @@ Generated: 2026-07-03
 
 ## Summary
 
-- Pages audited: 584
-- Pages below target word count: 59
-- Pages with popular enquiry search sections: 427
-- Pages missing required popular enquiry searches: 64
+- Pages audited: 585
+- Pages below target word count: 60
+- Pages with popular enquiry search sections: 424
+- Pages missing required popular enquiry searches: 66
 - Pages with RFQ checklist: 510
-- Pages with CTA: 525
-- Pages with real images: 525
-- Pages with any audit flag: 74
+- Pages with CTA: 526
+- Pages with real images: 526
+- Pages with any audit flag: 77
 
 ## Notes
 
@@ -80,3 +80,4 @@ Generated: 2026-07-03
 - /stainless-steel-suppliers-puducherry/: 17/600 words (city)
 - /stainless-steel-suppliers-thiruvananthapuram/: 17/600 words (city)
 - /stainless-steel-suppliers-udumalaipettai/: 17/600 words (city)
+- /weight-charts/: 594/800 words (core)
