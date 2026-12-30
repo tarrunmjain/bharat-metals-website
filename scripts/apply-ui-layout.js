@@ -50,6 +50,9 @@ const css = `
 .footer-top-pages ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .footer-contact { margin-bottom: 0; }
 
+/* Wide tables scroll inside their box on phones */
+.data-table { overflow-x: auto; }
+
 /* Same white rounded box for every listing icon */
 .top-icon.icon-google, .top-icon.icon-indiamart { width: 24px; min-width: 24px; height: 24px; border-radius: 6px; background: #fff; filter: none; }
 .top-icon.icon-google img, .top-icon.icon-indiamart img { width: 20px; height: 20px; max-width: 20px; max-height: 20px; }

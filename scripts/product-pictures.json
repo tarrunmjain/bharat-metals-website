@@ -1,0 +1,380 @@
+{
+ "pictures": {
+  "ss-sheet-stacks-on-pallets": {
+   "caption": "Sheet stacks on pallets",
+   "w": 1000,
+   "h": 563
+  },
+  "ss-sheet-bundles": {
+   "caption": "Sheet bundles",
+   "w": 700,
+   "h": 700
+  },
+  "ss-large-sheets": {
+   "caption": "Large sheets laid flat",
+   "w": 900,
+   "h": 600
+  },
+  "ss-sheet-stack": {
+   "caption": "Sheet stack",
+   "w": 700,
+   "h": 450
+  },
+  "ss-sheets-blue-protective-film": {
+   "caption": "Sheets with blue protective film",
+   "w": 800,
+   "h": 800
+  },
+  "ss-cut-to-size-sheets": {
+   "caption": "Stacked sheets",
+   "w": 500,
+   "h": 500
+  },
+  "ss-plates-in-warehouse": {
+   "caption": "Plates, matte finish",
+   "w": 958,
+   "h": 778
+  },
+  "ss-long-plate": {
+   "caption": "Long plates",
+   "w": 800,
+   "h": 800
+  },
+  "ss-bright-round-bars": {
+   "caption": "Bright round bars",
+   "w": 600,
+   "h": 600
+  },
+  "ss-round-bar-cut-lengths": {
+   "caption": "Round bars in cut lengths",
+   "w": 700,
+   "h": 500
+  },
+  "ss-large-diameter-round-bars": {
+   "caption": "Large diameter round bars",
+   "w": 1000,
+   "h": 733
+  },
+  "ss-round-bars-row": {
+   "caption": "Round bars, long lengths",
+   "w": 600,
+   "h": 400
+  },
+  "ss-turned-round-bars": {
+   "caption": "Turned round bars",
+   "w": 545,
+   "h": 450
+  },
+  "ss-polished-round-bars": {
+   "caption": "Polished round bars",
+   "w": 1000,
+   "h": 438
+  },
+  "ss-round-bars-on-rack": {
+   "caption": "Round bars on a rack",
+   "w": 704,
+   "h": 1000
+  },
+  "ss-round-bar-bundle": {
+   "caption": "Round bar bundle",
+   "w": 1000,
+   "h": 461
+  },
+  "ss-bevelled-pipes": {
+   "caption": "Pipes with bevelled ends",
+   "w": 624,
+   "h": 419
+  },
+  "ss-large-diameter-pipes": {
+   "caption": "Large diameter pipes",
+   "w": 1000,
+   "h": 528
+  },
+  "ss-polished-tubes": {
+   "caption": "Polished tubes, mixed sizes",
+   "w": 700,
+   "h": 525
+  },
+  "ss-tubes-on-rack": {
+   "caption": "Tubes on racks",
+   "w": 700,
+   "h": 485
+  },
+  "ss-pipe-stacks": {
+   "caption": "Pipe stacks",
+   "w": 1000,
+   "h": 528
+  },
+  "ss-heavy-wall-pipes": {
+   "caption": "Heavy wall pipes",
+   "w": 680,
+   "h": 536
+  },
+  "ss-polished-pipes-on-racks": {
+   "caption": "Polished pipes on racks",
+   "w": 1000,
+   "h": 833
+  },
+  "ss-round-tube-bundle": {
+   "caption": "Round tube bundle",
+   "w": 800,
+   "h": 800
+  },
+  "ss-angle-bundle": {
+   "caption": "Angle bundle",
+   "w": 750,
+   "h": 750
+  },
+  "ss-angles-stacked": {
+   "caption": "Stacked angles",
+   "w": 600,
+   "h": 600
+  },
+  "ss-flat-bar-bundles": {
+   "caption": "Flat bar bundles",
+   "w": 1000,
+   "h": 1000
+  },
+  "ss-flat-bars": {
+   "caption": "Flat bars, mixed sizes",
+   "w": 750,
+   "h": 550
+  },
+  "ss-flanges-packed": {
+   "caption": "Flanges packed on pallets",
+   "w": 800,
+   "h": 800
+  },
+  "ss-butt-weld-tees": {
+   "caption": "Butt weld tees",
+   "w": 650,
+   "h": 660
+  },
+  "ss-pipe-fittings-racks": {
+   "caption": "Pipe fittings on racks",
+   "w": 1000,
+   "h": 669
+  },
+  "ss-threaded-fittings": {
+   "caption": "Threaded fittings",
+   "w": 1000,
+   "h": 670
+  },
+  "ss-elbows-stub-ends": {
+   "caption": "Elbows, stub ends and tees",
+   "w": 600,
+   "h": 450
+  },
+  "copper-rods-and-flat": {
+   "caption": "Copper rods and flat bar",
+   "w": 1000,
+   "h": 750
+  },
+  "copper-round-bars": {
+   "caption": "Copper round bars and plates",
+   "w": 800,
+   "h": 800
+  },
+  "brass-hex-bars": {
+   "caption": "Brass hex bars",
+   "w": 889,
+   "h": 667
+  },
+  "brass-hollow-rods-hex": {
+   "caption": "Brass hollow rods and hex bars",
+   "w": 1000,
+   "h": 667
+  },
+  "brass-sheets": {
+   "caption": "Brass sheets on pallets",
+   "w": 1000,
+   "h": 665
+  },
+  "brass-rods-pipes-mixed": {
+   "caption": "Brass rods, pipes and sections",
+   "w": 776,
+   "h": 1000
+  },
+  "aluminium-billets": {
+   "caption": "Aluminium large round bars",
+   "w": 1000,
+   "h": 496
+  },
+  "aluminium-plates": {
+   "caption": "Aluminium plates",
+   "w": 600,
+   "h": 600
+  },
+  "aluminium-round-bars": {
+   "caption": "Aluminium round bars",
+   "w": 1000,
+   "h": 556
+  },
+  "sheet-perforating": {
+   "caption": "Sheet perforating on a punching machine",
+   "w": 1000,
+   "h": 666
+  },
+  "cutting-circles-from-bar": {
+   "caption": "Discs cut from round bar",
+   "w": 1000,
+   "h": 666
+  }
+ },
+ "pages": {
+  "stainless-steel-sheets": [
+   "ss-sheet-stacks-on-pallets",
+   "ss-sheet-stack",
+   "ss-sheets-blue-protective-film",
+   "ss-cut-to-size-sheets"
+  ],
+  "stainless-steel-sheets-chennai": [
+   "ss-sheet-bundles",
+   "ss-large-sheets",
+   "ss-sheets-blue-protective-film",
+   "ss-sheet-stack"
+  ],
+  "stainless-steel-plates": [
+   "ss-plates-in-warehouse",
+   "ss-long-plate",
+   "ss-large-sheets"
+  ],
+  "stainless-steel-rods": [
+   "ss-bright-round-bars",
+   "ss-polished-round-bars",
+   "ss-round-bar-bundle",
+   "ss-round-bars-row"
+  ],
+  "stainless-steel-rods-chennai": [
+   "ss-bright-round-bars",
+   "ss-polished-round-bars",
+   "ss-round-bar-bundle",
+   "ss-round-bars-row"
+  ],
+  "stainless-steel-bright-bars": [
+   "ss-bright-round-bars",
+   "ss-polished-round-bars",
+   "ss-round-bar-bundle",
+   "ss-round-bars-row"
+  ],
+  "stainless-steel-bars": [
+   "ss-large-diameter-round-bars",
+   "ss-round-bars-on-rack",
+   "ss-round-bar-cut-lengths",
+   "ss-turned-round-bars"
+  ],
+  "stainless-steel-bars-chennai": [
+   "ss-large-diameter-round-bars",
+   "ss-round-bars-on-rack",
+   "ss-round-bar-cut-lengths",
+   "ss-turned-round-bars"
+  ],
+  "stainless-steel-pipes": [
+   "ss-pipe-stacks",
+   "ss-large-diameter-pipes",
+   "ss-polished-pipes-on-racks",
+   "ss-bevelled-pipes"
+  ],
+  "stainless-steel-pipes-chennai": [
+   "ss-pipe-stacks",
+   "ss-large-diameter-pipes",
+   "ss-polished-pipes-on-racks",
+   "ss-bevelled-pipes"
+  ],
+  "stainless-steel-seamless-pipes": [
+   "ss-heavy-wall-pipes",
+   "ss-bevelled-pipes",
+   "ss-pipe-stacks"
+  ],
+  "stainless-steel-erw-pipes": [
+   "ss-large-diameter-pipes",
+   "ss-pipe-stacks",
+   "ss-round-tube-bundle"
+  ],
+  "stainless-steel-tubes": [
+   "ss-round-tube-bundle",
+   "ss-tubes-on-rack",
+   "ss-polished-tubes"
+  ],
+  "polished-stainless-steel-pipes-chennai": [
+   "ss-polished-tubes",
+   "ss-polished-pipes-on-racks",
+   "ss-round-tube-bundle"
+  ],
+  "stainless-steel-angles": [
+   "ss-angle-bundle",
+   "ss-angles-stacked"
+  ],
+  "stainless-steel-flats": [
+   "ss-flat-bar-bundles",
+   "ss-flat-bars"
+  ],
+  "stainless-steel-flanges": [
+   "ss-flanges-packed"
+  ],
+  "stainless-steel-fittings": [
+   "ss-butt-weld-tees",
+   "ss-pipe-fittings-racks",
+   "ss-threaded-fittings",
+   "ss-elbows-stub-ends"
+  ],
+  "stainless-steel-perforated-sheets": [
+   "sheet-perforating"
+  ],
+  "stainless-steel-circles": [
+   "cutting-circles-from-bar"
+  ],
+  "copper": [
+   "copper-rods-and-flat",
+   "copper-round-bars"
+  ],
+  "copper-rods": [
+   "copper-rods-and-flat",
+   "copper-round-bars"
+  ],
+  "copper-bars": [
+   "copper-rods-and-flat",
+   "copper-round-bars"
+  ],
+  "brass": [
+   "brass-sheets",
+   "brass-hollow-rods-hex",
+   "brass-rods-pipes-mixed",
+   "brass-hex-bars"
+  ],
+  "brass-rods": [
+   "brass-hex-bars",
+   "brass-rods-pipes-mixed",
+   "brass-hollow-rods-hex"
+  ],
+  "brass-bars": [
+   "brass-hex-bars",
+   "brass-rods-pipes-mixed",
+   "brass-hollow-rods-hex"
+  ],
+  "brass-pipes": [
+   "brass-hollow-rods-hex",
+   "brass-rods-pipes-mixed"
+  ],
+  "brass-bush-pipes": [
+   "brass-hollow-rods-hex",
+   "brass-rods-pipes-mixed"
+  ],
+  "aluminium": [
+   "aluminium-round-bars",
+   "aluminium-billets",
+   "aluminium-plates"
+  ],
+  "aluminium-rods": [
+   "aluminium-round-bars",
+   "aluminium-billets"
+  ],
+  "aluminium-bars": [
+   "aluminium-round-bars",
+   "aluminium-billets"
+  ],
+  "aluminium-plates": [
+   "aluminium-plates"
+  ]
+ }
+}
