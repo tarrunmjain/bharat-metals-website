@@ -5,23 +5,21 @@ const path = require("path");
 const root = path.join(__dirname, "..");
 
 const listings = [
-  { key: "justdial", name: "Justdial", mark: "Jd", url: "https://www.justdial.com/Chennai/Bharath-Metals-Near-Sindicate-Bank-Main-Branch-Parrys/044PXX44-XX44-000638848469-O2R5_BZDET" },
-  { key: "exportersindia", name: "ExportersIndia", mark: "Ei", url: "https://www.exportersindia.com/bharat-metals-chennai/" },
-  { key: "bing", name: "Bing Maps", mark: "b", url: "https://www.bing.com/maps?ss=ypid.YN3381DD2A1E1E95E6" }
+  { key: "justdial", name: "Justdial", icon: "justdial.svg", url: "https://www.justdial.com/Chennai/Bharath-Metals-Near-Sindicate-Bank-Main-Branch-Parrys/044PXX44-XX44-000638848469-O2R5_BZDET" },
+  { key: "exportersindia", name: "ExportersIndia", icon: "exportersindia.webp", url: "https://www.exportersindia.com/bharat-metals-chennai/" },
+  { key: "bing", name: "Bing Maps", icon: "bing.webp", url: "https://www.bing.com/maps?ss=ypid.YN3381DD2A1E1E95E6" }
 ];
 
 const link = (l, cls, where, inner) =>
   `<a${cls} href="${l.url}" target="_blank" rel="noopener" aria-label="Bharat Metals on ${l.name}" title="${l.name}" data-ga-event="click_${l.key}" data-ga-location="${where}" data-ga-label="${where}_${l.key}">${inner}</a>`;
-const top = listings.map((l) => link(l, ` class="top-icon listing-mark listing-${l.key}"`, "topbar", `<span aria-hidden="true">${l.mark}</span>`)).join("");
-const foot = listings.map((l) => link(l, "", "footer", `<b class="listing-mark listing-${l.key}" aria-hidden="true">${l.mark}</b><span>${l.name}</span>`)).join("");
+const img = (l, base) => `<img src="${base}assets/icons/${l.icon}" alt="" width="24" height="24" decoding="async" aria-hidden="true">`;
+const topLink = (l, base) => link(l, ` class="top-icon listing-mark"`, "topbar", img(l, base));
+const footLink = (l, base) => link(l, "", "footer", `<b class="listing-mark" aria-hidden="true">${img(l, base)}</b><span>${l.name}</span>`);
 
 const css = `
 /* Listing links */
-.listing-mark { display: inline-flex; align-items: center; justify-content: center; width: 24px; min-width: 24px; height: 24px; border-radius: 6px; font-size: 0.72rem; font-weight: 800; font-style: normal; line-height: 1; color: #fff; }
-.top-icon.listing-mark:hover, .top-icon.listing-mark:focus-visible { color: #fff; }
-.listing-justdial { background: #0a7cc9; }
-.listing-exportersindia { background: #c8551b; }
-.listing-bing { background: #0b7a75; }
+.listing-mark, .top-icon.listing-mark { display: inline-flex; align-items: center; justify-content: center; width: 24px; min-width: 24px; height: 24px; overflow: hidden; border-radius: 6px; background: #fff; }
+.listing-mark img, .top-icon.listing-mark img, .footer-utility-links .listing-mark img { width: 24px; height: 24px; padding: 0; border-radius: 0; object-fit: contain; }
 .footer-utility-links { flex-wrap: wrap; }
 @media (max-width: 640px) { .top-icons { gap: 10px; flex-wrap: wrap; } }
 `;
@@ -35,11 +33,13 @@ function walk(dir) {
     else if (entry.name.endsWith(".html")) {
       const before = fs.readFileSync(file, "utf8");
       let html = before;
-      if (!html.includes('data-ga-label="topbar_justdial"')) {
-        html = html.replace(/(<a class="top-icon icon-indiamart"[\s\S]*?<\/a>)/, (m) => m + top);
-      }
-      if (!html.includes('data-ga-label="footer_justdial"')) {
-        html = html.replace(/(<div class="footer-utility-links"[^>]*>[\s\S]*?)(\s*<\/div>)/, (m, a, b) => `${a}\n    ${foot}${b}`);
+      // Drop links from an earlier run, then add the current set after IndiaMART in both places.
+      html = html.replace(/<a (?:class="top-icon listing-mark[^"]*" )?href="[^"]*"[^>]*data-ga-label="(?:topbar|footer)_(?:justdial|exportersindia|bing)"[^>]*>[\s\S]*?<\/a>/g, "");
+      const icon = html.match(/src="([^"]*)assets\/icons\/indiamart\.webp"/);
+      if (icon) {
+        const base = icon[1];
+        html = html.replace(/<a class="top-icon icon-indiamart"[\s\S]*?<\/a>/, (m) => m + listings.map((l) => topLink(l, base)).join(""));
+        html = html.replace(/<a [^>]*data-ga-label="footer_indiamart"[^>]*>[\s\S]*?<\/a>/, (m) => m + listings.map((l) => footLink(l, base)).join(""));
       }
       if (html !== before) { fs.writeFileSync(file, html); changed += 1; }
     }
