@@ -80,4 +80,4 @@ Generated: 2026-07-03
 - /stainless-steel-suppliers-puducherry/: 17/600 words (city)
 - /stainless-steel-suppliers-thiruvananthapuram/: 17/600 words (city)
 - /stainless-steel-suppliers-udumalaipettai/: 17/600 words (city)
-- /weight-charts/: 594/800 words (core)
+- /weight-charts/: 604/800 words (core)
