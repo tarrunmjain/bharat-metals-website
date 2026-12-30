@@ -1,9 +1,12 @@
 # Image Alt SEO Audit
 
-- Images checked: 4181
-- Missing alt count: 2332
+- Images checked: 4184
+- Missing alt count: 2335
 - Result: FAIL
 
+- Missing alt: /
+- Missing alt: /
+- Missing alt: /
 - Missing alt: /
 - Missing alt: /
 - Missing alt: /
